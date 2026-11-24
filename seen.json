@@ -490,6 +490,12 @@
     "2026-10-20",
     "2026-10-27"
   ],
+  "https://hbr.org/podcast/2026/11/innovation-summit-2026-blocks-jack-dorsey-on-building-a-company-around-intelligence": [
+    "2026-11-24"
+  ],
+  "https://hbr.org/podcast/2026/11/who-will-make-a-great-leader-theres-a-test-for-that": [
+    "2026-11-24"
+  ],
   "https://sloanreview.mit.edu/article/algorithms-trap-us-in-the-familiar-can-they-also-spark-breakthroughs/": [
     "2026-08-25"
   ],
@@ -620,19 +626,22 @@
   "https://www.anthropic.com/research/agents-judgment-calls": [
     "2026-11-03",
     "2026-11-10",
-    "2026-11-17"
+    "2026-11-17",
+    "2026-11-24"
   ],
   "https://www.anthropic.com/research/alignment-assessment-ukaisi": [
     "2026-11-17"
   ],
   "https://www.anthropic.com/research/claude-electronics-design": [
     "2026-11-10",
-    "2026-11-17"
+    "2026-11-17",
+    "2026-11-24"
   ],
   "https://www.anthropic.com/research/early-progress-drug-development": [
     "2026-11-03",
     "2026-11-10",
-    "2026-11-17"
+    "2026-11-17",
+    "2026-11-24"
   ],
   "https://www.anthropic.com/research/economic-index-june-2026-report": [
     "2026-06-30",
@@ -641,6 +650,9 @@
   "https://www.anthropic.com/research/employment-at-anthropic": [
     "2026-10-27",
     "2026-11-03"
+  ],
+  "https://www.anthropic.com/research/working-with-ai": [
+    "2026-11-24"
   ],
   "https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-laying-a-strong-foundation": [
     "2026-07-21",
@@ -745,6 +757,9 @@
   "https://www.mckinsey.com/featured-insights/mckinsey-on-books/author-talks-why-leadership-intelligence-matters-in-the-ai-age": [
     "2026-09-15"
   ],
+  "https://www.mckinsey.com/featured-insights/what-it-really-takes-to-get-value-from-ai-highlights-from-mckinsey-media-day": [
+    "2026-11-24"
+  ],
   "https://www.mckinsey.com/industries/agriculture/our-insights/how-agility-and-ai-could-rewire-agriculture-trading": [
     "2026-05-13",
     "2026-05-14",
@@ -798,8 +813,14 @@
   "https://www.mckinsey.com/industries/industrials/our-insights/the-operating-model-advantage-why-ai-winners-are-rewiring-their-organizations": [
     "2026-07-13"
   ],
+  "https://www.mckinsey.com/industries/industrials/our-insights/the-unit-of-activation-how-industrial-companies-can-make-ai-work": [
+    "2026-11-24"
+  ],
   "https://www.mckinsey.com/industries/industrials/our-insights/wartsila-ceo-hakan-agnevall-focus-flexibility-and-the-next-wave-of-growth": [
     "2026-11-10"
+  ],
+  "https://www.mckinsey.com/industries/life-sciences/our-insights/building-pharmas-laboratory-of-the-future": [
+    "2026-11-24"
   ],
   "https://www.mckinsey.com/industries/metals-and-mining/our-insights/harnessing-ai-to-make-mining-safer": [
     "2026-09-29"
@@ -814,6 +835,9 @@
   ],
   "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/navigating-the-ai-infrastructure-mismatch-equinix-ceo-adaire-fox-martin": [
     "2026-11-17"
+  ],
+  "https://www.mckinsey.com/institute-for-economic-mobility/our-insights/advancing-us-economic-mobility-in-the-age-of-ai": [
+    "2026-11-24"
   ],
   "https://www.mckinsey.com/mgi/media-center/mckinsey-research-shows-ai-creating-more-jobs-than-automation-displaces-but-11-million-american-workers-will-need-help-this-decade": [
     "2026-10-20"
