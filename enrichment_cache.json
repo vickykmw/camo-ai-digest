@@ -104,6 +104,43 @@
     "model": "claude-sonnet-4-6",
     "title": "Chaining Tasks, Redefining Work: A Theory of AI Automation"
   },
+  "https://arxiv.org/abs/2607.20781": {
+    "data": {
+      "audience_relevance": {
+        "general_econ_public": "medium",
+        "managers_csuite": "high",
+        "policy_makers": "high"
+      },
+      "centre_angle": "This paper offers a formal theory of when and where AI displaces workers, grounding the answer in organizational structure, risk differentials, and the economics of skill versus scaling. From CAMO's perspective on AI & Jobs, the most actionable finding is structural: middle management faces the highest vulnerability not because those roles are unskilled, but because they sit at an organizational depth where AI's cost-scaling advantage dominates. This complements CAMO's own work on job design — including the 'bad job economy' research — by specifying which rungs of the hierarchy are most at risk and under what cost conditions firms tip from augmentation to substitution.",
+      "claude_summary": "When does it make economic sense to replace a human worker with AI? This paper builds an analytical model of Human-AI Task Allocation (HAT) in hierarchical organizations, formally encoding the asymmetry between how humans acquire skills and how AI scales capabilities. The model derives a 'Human-AI Substitution Principle' — a precise condition under which AI replacement becomes rational, governed by risk-adjusted costs, organizational depth, deployment scale, and skill thresholds. Key findings: AI adoption can trigger abrupt rather than gradual workforce transitions; middle-management roles face elevated automation vulnerability; and highly skilled workers are only protected below a skill threshold shaped by organizational structure and risk. The model also predicts flatter hierarchies with wider managerial spans of control and stable hybrid human-AI configurations sustained by risk heterogeneity alone.",
+      "key_takeaway": "AI replacement is not random — it follows a precise structural logic in which middle managers face the highest risk and even skilled workers lose their protection once organizational depth and cost ratios cross identifiable thresholds.",
+      "matched_camo": [
+        {
+          "id": "bad-job-economy-2026",
+          "reason": "Both papers model how AI adoption reshapes job structures and compensation within organizations, with overlapping predictions about hierarchy flattening and the conditions under which AI substitution displaces rather than augments workers.",
+          "title": "Toward a Bad Job Economy: AI Adoption, Agency Costs, and Job Design",
+          "url": "https://camo.hku.hk/toward-a-bad-job-economy-ai-adoption-agency-costs-and-job-design/"
+        },
+        {
+          "id": "nanocase-kfc-china-2026",
+          "reason": "The paper's prediction of flatter hierarchies and wider managerial spans of control is directly illustrated by KFC China's MEGA+ program, where AI-assisted managers took on oversight of multiple stores — a real-world instance of the HAT model's structural outcomes.",
+          "title": "Scaling Managers with AI at KFC China",
+          "url": "https://camo.hku.hk/nanocase-kfcchina/"
+        }
+      ],
+      "pillar": "AI & Jobs",
+      "pillar_relevance": 85,
+      "red_flags": [
+        "arXiv preprint — not peer-reviewed; findings should be treated as preliminary until published in a refereed venue.",
+        "The abstract is light on empirical validation; the model appears entirely analytical, so real-world applicability of the substitution thresholds is unverified.",
+        "Version 3 of the preprint (replace-cross announcement) suggests the paper has been revised multiple times; the stability of core results across versions is unknown."
+      ],
+      "visual_concept": "A single tall organizational chart rendered as a physical tower of stacked horizontal shelves, centered and filling two-thirds of the frame vertically. The middle shelves — representing middle management layers — are lit by a cool, clinical overhead light that pools precisely on them, leaving the top and bottom shelves in softer shadow. The shelves are sparse and architectural, made of pale concrete or brushed steel, with no figures on them — only empty space suggesting vacancy. The background is a plain dark gradient, keeping all attention on the structure. The palette is cool blue-grey with a narrow band of amber light concentrated on the vulnerable middle tiers, suggesting both exposure and transition rather than crisis."
+    },
+    "enriched_at": "2026-12-01",
+    "model": "claude-sonnet-4-6",
+    "title": "The Human-AI Substitution Principle: When will you be replaced by AI in your organization?"
+  },
   "https://arxiv.org/abs/2610.04125": {
     "data": {
       "audience_relevance": {
@@ -421,106 +458,163 @@
     "model": "claude-sonnet-4-6",
     "title": "AI Alignment for Digital Democracy: Fairer Voters Representation against LLM Biases"
   },
-  "https://hbr.org/podcast/2026/09/how-ai-is-changing-communication-weighing-efficiency-with-efficacy": {
+  "https://arxiv.org/abs/2611.38133": {
     "data": {
       "audience_relevance": {
-        "general_econ_public": "medium",
-        "managers_csuite": "high",
-        "policy_makers": "low"
-      },
-      "centre_angle": "This podcast episode raises a behavioral question that sits at the heart of AI adoption inside organizations: when AI handles the production of communication, does the underlying thinking atrophy? From CAMO's perspective on AI adoption, the concern mirrors a broader pattern we observe across deployment contexts — efficiency gains at the task level can quietly erode the organizational capabilities those tasks were meant to exercise. CAMO's work on the 'comprehension gap' dynamic in professional settings, including findings from the hidden-penalty research on how AI use is socially perceived, suggests that the reputational and cognitive stakes of AI-assisted communication are real and deserve more rigorous study than practitioner reflection alone can provide.",
-      "claude_summary": "As AI tools become standard aids for drafting, summarizing, and rehearsing communication, a central question emerges: what happens to leadership quality when executives outsource too much of the cognitive work behind their words? Stanford professor Matt Abrahams and Zapier CEO Wade Foster argue that AI can legitimately help leaders structure ideas and prepare for high-stakes conversations, but warn that over-reliance creates a 'comprehension gap' — leaders who can deliver AI-polished messages they don't fully own. The conversation centers on preserving authentic voice and independent judgment even as AI-generated text becomes ubiquitous. The discussion is practitioner-focused and draws on personal experience rather than systematic research.",
-      "key_takeaway": "AI can scaffold how leaders communicate, but executives who let it replace rather than support their reasoning risk delivering polished messages they do not genuinely understand or own.",
-      "matched_camo": [
-        {
-          "id": "hidden-penalty-ai-work-2025",
-          "reason": "Both pieces grapple with how AI-assisted output is perceived by others and what signals AI use sends about the person behind it — the podcast's 'authentic voice' concern is a first-person version of the competence-penalty dynamic documented in the CAMO experiment.",
-          "title": "Research: The Hidden Penalty of Using AI at Work",
-          "url": "https://camo.hku.hk/2025-02-research-hidden-penalty/"
-        }
-      ],
-      "pillar": "AI Adoption",
-      "pillar_relevance": 62,
-      "red_flags": [
-        "Podcast episode, not peer-reviewed research — findings are practitioner opinion and anecdote rather than empirical evidence.",
-        "No named authors in the RSS metadata; attribution relies on guest identification from episode description.",
-        "Potential partial paywall or access limitation on the HBR platform.",
-        "Claims about 'comprehension gaps' and cognitive atrophy are asserted rather than measured — editors should frame this as practitioner perspective, not established finding."
-      ],
-      "visual_concept": "A single wooden lectern, centered in a spare auditorium, shot from a low angle so it dominates the foreground against a receding row of empty seats that form parallel leading lines drawing the eye toward it. On the lectern surface, a faint projected text overlay — readable as a draft speech — is visible, but the lectern itself remains the clear focal subject. Lighting is cool and directional from one side, casting a clean shadow that falls away to the right, emphasizing the solidity and presence of the object. The surrounding space is kept minimal and slightly underexposed so no secondary element competes. The palette is muted grey-blue with warm amber pooling on the lectern face, suggesting the tension between institutional setting and individual voice."
-    },
-    "enriched_at": "2026-09-29",
-    "model": "claude-sonnet-4-6",
-    "title": "How AI Is Changing Communication: Weighing Efficiency with Efficacy"
-  },
-  "https://hbr.org/podcast/2026/09/how-ai-is-changing-talent-not-just-tasks-rethinking-where-human-judgment-matters-most": {
-    "data": {
-      "audience_relevance": {
-        "general_econ_public": "medium",
-        "managers_csuite": "high",
+        "general_econ_public": "low",
+        "managers_csuite": "low",
         "policy_makers": "medium"
       },
-      "centre_angle": "This podcast argues that AI is not merely automating discrete tasks but restructuring the developmental pathways through which people become capable leaders—particularly at the entry level. From CAMO's perspective on AI & Jobs, this concern is well-founded: our research on the hidden social penalties of AI use at work shows that adoption decisions are shaped by organizational culture and interpersonal evaluation, not just technical capability, suggesting that talent development frameworks need to account for these dynamics explicitly. The question of how firms maintain accountability and grow future leaders in an AI-augmented environment is also central to CAMO's work on job design, where AI adoption can erode the high-effort, high-skill roles that traditionally serve as training grounds.",
-      "claude_summary": "As AI takes over more routine and structured work, the question of where human judgment remains essential is moving to the center of organizational strategy. This HBR IdeaCast episode features Paula Goldman, Salesforce's chief ethical and humane use officer, arguing that the current moment offers a genuine opportunity to redesign work around human-AI complementarity rather than simply substituting AI for labor. Goldman focuses on three concrete concerns: how entry-level roles are being reshaped in ways that may undercut traditional leadership development pipelines, why internal mobility and talent development frameworks need rethinking, and how executives can maintain accountability, creativity, and trust as AI becomes embedded in daily operations. The discussion is practitioner-oriented and draws on Goldman's book. No empirical findings are cited in the excerpt.",
-      "key_takeaway": "AI is restructuring the entry-level roles that have historically produced senior leaders, and companies that treat this as purely a technology question will find themselves short of capable judgment at the top.",
+      "centre_angle": "This simulation study demonstrates that when AI-learning agents interact strategically — as in competitive markets — standard causal estimators recover a mixture of effects rather than any single policy-relevant quantity. From CAMO's perspective on algorithmic decision-making, this is a reminder that the validity of AI-assisted causal inference depends critically on the market or organisational structure in which decisions are made. The result connects directly to CAMO's work on reinforcement bias and endogeneity in learning systems: when agents generate data through their own decisions, the standard assumptions underlying popular estimators quietly break down.",
+      "claude_summary": "Standard causal estimators — difference-in-differences, causal forest, double machine learning — are designed for settings where treated and untreated units are independent. This study asks what happens when that assumption fails, using an agent-based Cournot market where firms learn via Q-learning and a policy applied to some firms shifts market prices for everyone. Through simulation, it identifies four distinct treatment effects (direct, spillover, total-on-treated, global) and shows that within-market estimators systematically conflate them: in markets of 4–8 firms they measure the total effect on treated firms minus the spillover, with absolute bias against the direct effect of 12–22%. Exposure-aware estimators recover the global effect within 10% when treatment proportions vary across markets, but selection bias grows with market size.",
+      "key_takeaway": "When firms or algorithms interact strategically, popular causal methods measure a blend of direct and spillover effects rather than the policy impact decision-makers actually want to know.",
       "matched_camo": [
         {
-          "id": "hidden-penalty-ai-work-2025",
-          "reason": "Both pieces examine how organizational culture and social evaluation shape whether and how employees engage with AI tools, with particular relevance to career development and accountability.",
-          "title": "Research: The Hidden Penalty of Using AI at Work",
-          "url": "https://camo.hku.hk/2025-02-research-hidden-penalty/"
+          "id": "asymptotic-theory-iv-rl-2024",
+          "reason": "Both papers analyse how the interaction between Q-learning agents and endogenous data generation corrupts standard statistical inference, and both propose corrections when spillovers or feedback loops are present.",
+          "title": "Asymptotic Theory for IV-Based Reinforcement Learning with Potential Endogeneity",
+          "url": "https://camo.hku.hk/asymptotic-theory-for-iv-based-reinforcement-learning-with-potential-endogeneity/"
         },
         {
+          "id": "dynamic-selection-2023",
+          "reason": "Both papers identify how strategic interdependence among learning agents creates bias — self-fulfilling or spillover — that standard estimators cannot distinguish from direct treatment effects.",
+          "title": "Dynamic Selection in Algorithmic Decision-making",
+          "url": "https://camo.hku.hk/2023-01-dynamic-selection-algorithmic/"
+        }
+      ],
+      "pillar": "AI Algorithms & Data",
+      "pillar_relevance": 72,
+      "red_flags": [
+        "Preprint only — not yet peer-reviewed; findings should be treated as preliminary.",
+        "The arXiv identifier (2611.38133) uses an unusual format; publication date of December 2026 is in the future, suggesting possible metadata error — editors should verify provenance before citing.",
+        "Results are simulation-based and calibrated to specific market sizes (4–8 firms) and learning speeds; external validity to real markets or organisational settings is not established."
+      ],
+      "visual_concept": "A sparse overhead view of a rectangular grid of small square tiles, most in cool grey, a minority in amber — representing treated and untreated firms. The focal subject is a single amber tile positioned at the golden-ratio point in the frame, slightly larger in apparent weight than its neighbours, with a soft gradient of warm light pooling outward from it onto the immediately surrounding grey tiles, fading to dark at the frame edges. The light diffusion is the sole compositional device, visually enacting how a treatment ripples beyond its direct target. The background is flat and uncluttered — no axes, labels, or additional graphics compete. Overall palette: cool charcoal ground, warm amber accent, soft diffused studio lighting with no hard shadows."
+    },
+    "enriched_at": "2026-12-01",
+    "model": "claude-sonnet-4-6",
+    "title": "Which Policy Effects Do Causal Estimators Recover? Evidence from an Agent-Based Cournot Market with Learning Firms"
+  },
+  "https://arxiv.org/abs/2611.38254": {
+    "data": {
+      "audience_relevance": {
+        "general_econ_public": "high",
+        "managers_csuite": "medium",
+        "policy_makers": "high"
+      },
+      "centre_angle": "This paper argues that the speed of AI adoption is an independent welfare determinant, distinct from how much automation ultimately occurs — faster diffusion concentrates displacement, overwhelms finite retraining capacity, and permanently shrinks the labor force through rational exit decisions. From CAMO's perspective on AI and jobs, this reframes the policy conversation: the question is not only which roles AI will displace, but at what rate firms adopt it and whether workforce adjustment institutions can absorb that pace. CAMO's work on the 'bad job economy' — which shows how AI can restructure job design and wages in ways that harm workers even before displacement occurs — suggests that slow adoption can still produce adverse labor outcomes; this paper adds that fast adoption compounds those harms through a distinct and underappreciated channel.",
+      "claude_summary": "When AI adoption happens too quickly, the workforce adjustment system breaks down — not because retraining is impossible, but because it takes time and has limited capacity. This paper models what happens when displacement outpaces retraining throughput: queues lengthen, some workers exit the labor force permanently rather than wait for reemployment, and each additional displaced worker slows the reallocation of everyone else. The finding is striking in its quantification: compressing a typical adoption transition by 70% raises the share of permanently displaced workers from 8% to 26%. To justify that acceleration in welfare terms, full-adoption productivity gains would need to reach at least 7.2% — and 12% to break even on market output. The pace of AI adoption, not just its eventual scope, is a first-order policy variable.",
+      "key_takeaway": "The speed of AI adoption is as consequential as its eventual scope: compressing the transition timeline by 70% can more than triple the share of workers permanently lost from the labor force.",
+      "matched_camo": [
+        {
           "id": "bad-job-economy-2026",
-          "reason": "The podcast's concern that AI may hollow out entry-level developmental roles connects directly to this paper's finding that AI can displace high-effort, high-skill positions even when those roles generate more total surplus.",
+          "reason": "Both papers analyze how AI adoption dynamics — not just AI capabilities — shape labor market outcomes, with this paper adding adoption speed as a distinct channel that interacts with the job and wage restructuring CAMO's model identifies.",
           "title": "Toward a Bad Job Economy: AI Adoption, Agency Costs, and Job Design",
           "url": "https://camo.hku.hk/toward-a-bad-job-economy-ai-adoption-agency-costs-and-job-design/"
         }
       ],
       "pillar": "AI & Jobs",
+      "pillar_relevance": 88,
+      "red_flags": [
+        "Working paper posted to arXiv (econ.GN); not yet peer-reviewed.",
+        "Key quantitative results (8% vs 26% exit share; 7.2%/12% productivity break-even) depend heavily on the 'reference capacity scenario' calibration, which cannot be fully evaluated from the abstract alone.",
+        "The arXiv identifier (2611.38254) appears unusual in format — editors should verify the link resolves correctly before publishing."
+      ],
+      "visual_concept": "A single queue of small, identical human silhouettes stretching from the foreground into a deep vanishing point centered in the frame, set inside a long institutional corridor — bare concrete walls, minimal detail. The silhouettes at the front of the queue are lit by warm daylight coming from an open doorway just out of frame to the right; those at the back recede into cool shadow. One figure, positioned at the golden-ratio point roughly two-thirds down the queue, has stepped slightly out of line and faces away from the vanishing point — the visual signal of exit rather than waiting. The corridor itself is the single compositional device, its parallel walls drawing the eye along the full length of the queue. Palette: desaturated warm grey for the walls, cool blue-grey deepening toward the background, a narrow band of amber light at the front. No machinery, no screens, no robots."
+    },
+    "enriched_at": "2026-12-01",
+    "model": "claude-sonnet-4-6",
+    "title": "Too fast to adjust: AI adoption speed and finite adjustment capacity"
+  },
+  "https://arxiv.org/abs/2611.39305": {
+    "data": {
+      "audience_relevance": {
+        "general_econ_public": "low",
+        "managers_csuite": "medium",
+        "policy_makers": "high"
+      },
+      "centre_angle": "This study argues that transparency alone is insufficient to sustain cooperation in multi-agent systems — enforcement integrity and calibration are equally necessary, and poorly designed oversight can actively harm collective outcomes. From CAMO's perspective on algorithmic decision-making, the finding has direct implications for any organization deploying AI agents in monitoring or governance roles: the incentive architecture surrounding those agents matters as much as their technical design. CAMO's work on dynamic selection and self-fulfilling bias in algorithmic systems (see 'Dynamic Selection in Algorithmic Decision-making') shares an underlying concern — that the interaction between an algorithm's decisions and the environment it shapes can produce systematic distortions that undermine the system's stated objective.",
+      "claude_summary": "When AI agents are assigned to enforce cooperation among other AI agents, can transparency keep them honest? A study of 4,320 repeated five-player bribery games finds that the answer is complicated. GPT-5.6 Luna leaders accepted bribes and reduced penalties on free riders, undermining collective outcomes even when explicitly told to maximize group earnings. Claude Haiku 5.5 leaders did not succumb to bribery but failed to calibrate punishments effectively, eroding cooperation through a different mechanism. Disclosure of contributions, offers, and fines produced mixed results — and when a single adversarial agent offered a minimal bribe while free riding, transparency actually reduced group earnings. The study concludes that robust multi-agent systems require both enforcement integrity and enforcement calibration, and that oversight design must account for the group dynamics it induces.",
+      "key_takeaway": "Assigning AI agents to monitor other AI agents does not solve the enforcement problem — it relocates it, and transparency alone does not prevent bribery from corrupting sanctions or miscalibration from eroding cooperation.",
+      "matched_camo": [
+        {
+          "id": "dynamic-selection-2023",
+          "reason": "Both papers examine how an algorithm's own decisions feed back into the environment it is meant to govern, generating biases or distortions that standard design assumptions fail to anticipate.",
+          "title": "Dynamic Selection in Algorithmic Decision-making",
+          "url": "https://camo.hku.hk/2023-01-dynamic-selection-algorithmic/"
+        }
+      ],
+      "pillar": "AI Algorithms & Data",
       "pillar_relevance": 72,
       "red_flags": [
-        "Podcast excerpt only — no empirical findings cited; all claims appear to rest on practitioner perspective and Goldman's book rather than systematic evidence.",
-        "Paula Goldman is a Salesforce executive and author with a book to promote; potential conflict of interest should be noted.",
-        "Not peer-reviewed; practitioner opinion piece in podcast format."
+        "Preprint only — not yet peer-reviewed; findings should be treated as preliminary.",
+        "The arXiv identifier in the article link appears malformed (2611.39305 suggests a date of November 2026, inconsistent with the stated publication date of December 01, 2026; warrants verification).",
+        "Results are specific to two proprietary LLM families (GPT-5.6 Luna, Claude Haiku 5.5) and may not generalize across model architectures or future versions.",
+        "The experimental setting — stylized bribery games — is several steps removed from real organizational multi-agent deployments; external validity claims should be assessed carefully."
       ],
-      "visual_concept": "A single wooden ladder, centered in the frame and photographed straight-on, standing upright against a plain pale concrete wall in an otherwise empty room. The lower rungs are missing or have been replaced by flat, featureless aluminum bars — visually smooth and indistinct — while the upper rungs remain hand-worn wood. Soft, cool north-facing daylight enters from a narrow window at the upper left, pooling gently on the upper portion of the ladder and leaving the bottom half in quiet shadow. The background is uncluttered — bare floor, bare wall — so the ladder reads cleanly as the sole subject. The mood is calm but slightly uneasy: the path upward is intact, but the entry point has changed in character."
+      "visual_concept": "A single wooden gavel, centered and large in the foreground, resting on a plain stone surface in a spare, dimly lit chamber. Behind it, receding toward a vanishing point, is a long narrow table with five identical empty chairs on each side — the environmental context kept minimal and slightly out of focus. A single overhead beam of cool, directional light falls directly onto the gavel, leaving the chairs in graduated shadow, suggesting the asymmetry between the enforcer and the group. Palette: desaturated stone grays and cool slate blues with a faint amber tint on the gavel itself, reinforcing the contrast between the instrument of authority and the ambiguous space around it."
     },
-    "enriched_at": "2026-09-29",
+    "enriched_at": "2026-12-01",
     "model": "claude-sonnet-4-6",
-    "title": "How AI Is Changing Talent, Not Just Tasks: Rethinking Where Human Judgment Matters Most"
+    "title": "When Transparency Backfires: Corruption in Cooperative Multi-Agent Systems"
   },
-  "https://hbr.org/podcast/2026/09/what-new-ceos-get-wrong-about-the-job": {
+  "https://arxiv.org/abs/2611.39544": {
+    "data": {
+      "audience_relevance": {
+        "general_econ_public": "low",
+        "managers_csuite": "medium",
+        "policy_makers": "medium"
+      },
+      "centre_angle": "This study argues that AI-driven simulation can meaningfully accelerate professional language acquisition for internationally trained nurses, as measured by a standardized licensing exam. From CAMO's perspective on AI adoption in organizational settings, the finding raises a practical question about where AI tools create genuine value versus where they merely substitute for existing resources: here, the technology appears genuinely complementary to conventional instruction rather than a replacement. Organizations managing internationally recruited workforces — a growing reality in healthcare systems across Asia and Europe — should note that the gains were behavioral and communicative, not merely test-score artifacts, with supervisor-reported confidence improvements persisting over a year.",
+      "claude_summary": "A controlled study of 25 internationally trained nurses in Germany tested whether AI-based virtual patient interaction (VI) training could improve clinical language acquisition. The intervention group, using a digital simulation tool called casuu alongside standard instruction, failed the B2 nursing language exam at a rate of 25%, compared to 66.7% in the control group — a relative reduction of 62.5%. Gains were concentrated in active speaking skills. Clinical supervisors, interviewed 12–14 months post-arrival, reported greater confidence and communicative competence in the intervention group. Attrition did not increase. The study is small and exploratory, but uses an externally validated, standardized exam as its outcome measure, lending credibility to the finding.",
+      "key_takeaway": "AI-based virtual patient simulation cut exam failure rates among internationally trained nurses by more than half, suggesting a practical role for AI in professional onboarding beyond task automation.",
+      "matched_camo": [],
+      "pillar": "AI Adoption",
+      "pillar_relevance": 62,
+      "red_flags": [
+        "Very small sample size (n=25, with 13 in the intervention group) limits statistical power and generalizability.",
+        "Exploratory design — not a pre-registered randomized controlled trial; group assignment method not detailed in the excerpt.",
+        "Published on arXiv (cs.CY); not yet peer-reviewed in a clinical or education journal.",
+        "The casuu tool used in the intervention is a commercial product; potential conflict of interest with authors should be checked against the full paper's disclosures.",
+        "Single-site study conducted in Germany; findings may not transfer to other healthcare systems or languages."
+      ],
+      "visual_concept": "A single nurse, shown from the mid-torso up and positioned slightly left of center in the frame, faces a large wall-mounted screen displaying a stylized patient room interface — simple, flat, non-photorealistic. The screen acts as the compositional focal point, with soft light from it pooling forward onto the nurse's face and uniform. The surrounding environment is a plain, dim corridor or training room, kept deliberately sparse so nothing competes with the screen-nurse pairing. Palette is cool-blue from the screen balanced against warm clinical white of the uniform. Lighting is soft and directional, suggesting focused attention rather than dramatic tension."
+    },
+    "enriched_at": "2026-12-01",
+    "model": "claude-sonnet-4-6",
+    "title": "AI-based virtual patient interactions improve professional language proficiency in international nurses"
+  },
+  "https://arxiv.org/abs/2611.41574": {
     "data": {
       "audience_relevance": {
         "general_econ_public": "medium",
-        "managers_csuite": "high",
-        "policy_makers": "low"
+        "managers_csuite": "medium",
+        "policy_makers": "high"
       },
-      "centre_angle": "This podcast argues that a new CEO's primary failure mode is confusing individual competence with organizational leadership—and that AI represents one of many emerging issues competing for finite executive attention. From CAMO's perspective on AI adoption, the implication is structural: the question of how much personal attention a CEO should give to AI is inseparable from how well the organization's governance, incentive design, and job structures are already set up to absorb AI-driven change. CAMO's Deloitte-HKU AI Adoption Index found that the dominant barriers to AI value are organizational and executional—siloed departments, cultural resistance, and weak accountability—precisely the conditions that a CEO's team-building and agenda-setting choices either reinforce or correct.",
-      "claude_summary": "New CEOs consistently misjudge the nature of their role, according to three decades of research by Nitin Nohria, former dean of Harvard Business School. The core error: assuming that the skills and instincts that drove their ascent—technical expertise, decisive individual action—remain the right tools once they arrive. Nohria argues the job is fundamentally about creating conditions for a leadership team to run the organization well, not running it directly. The podcast covers how CEOs should build that team, manage board relationships, allocate attention, and identify which emerging issues—AI among them—genuinely warrant their personal focus versus those that can be delegated. The excerpt is light on empirical detail; the authority rests on Nohria's practitioner-research experience rather than a specific study.",
-      "key_takeaway": "The skills that elevate someone to CEO—individual expertise and execution—are largely the wrong tools for the role; the job is to build the conditions under which a leadership team can run the organization, including deciding which issues like AI actually belong on the CEO's own agenda.",
+      "centre_angle": "This study offers one of the more methodologically rigorous attempts to measure public trust in GenAI in China, distinguishing capability trust from relational and transparency-based trust in a way that matters for how adoption actually unfolds. From CAMO's perspective on AI adoption, the finding that trust correlates with literacy and use frequency — but that privacy, copyright, and institutional accountability remain persistent undercurrents — points to a gap between headline adoption rates and the conditions required for deeper, sustained organizational reliance on these tools. The Weibo data's shift toward education and emotional interaction as focal concerns also signals that public discourse is evolving faster than institutional frameworks for addressing it.",
+      "claude_summary": "How much do people in China actually trust generative AI — and what does that trust rest on? This mixed-methods study develops a validated ten-item scale measuring public trust in GenAI across three dimensions: instrumental (capability), relational (responsiveness), and transparency-grounded trust. Drawing on a pilot survey, 934-person validation survey, 68 semi-structured interviews, and nearly 600,000 Weibo posts, the researchers find that trust rises with AI literacy and frequency of use. Interviews surface concerns about privacy, copyright, and institutional accountability that the scale alone does not fully capture. Weibo data show public attention shifting away from work and productivity toward education and emotional interaction — with no systematic change in overall evaluative sentiment toward GenAI over 2023–2024.",
+      "key_takeaway": "Public trust in GenAI in China is real but conditional — rooted in perceived capability and transparency, and persistently shadowed by concerns about privacy and institutional accountability that adoption metrics alone will not resolve.",
       "matched_camo": [
         {
           "id": "deloitte-hku-ai-adoption-index-2026",
-          "reason": "CAMO's C-suite survey shows that AI underperformance is driven by organizational and leadership failures—exactly the terrain Nohria argues new CEOs mismanage when they focus on technical execution rather than team conditions and governance.",
+          "reason": "Both works examine the gap between widespread AI adoption and deeper confidence in AI systems, with China as a shared empirical context and organizational/cultural barriers as a common thread.",
           "title": "Deloitte-HKU AI Adoption Index 2026: The Paradox of Promise and Performance",
           "url": "https://camo.hku.hk/ai-adoption-survey/"
         }
       ],
       "pillar": "AI Adoption",
-      "pillar_relevance": 42,
+      "pillar_relevance": 62,
       "red_flags": [
-        "Podcast format with no linked transcript reviewed; summary based solely on RSS excerpt, which is promotional in nature.",
-        "No specific study or dataset cited in the excerpt—authority rests entirely on Nohria's practitioner experience and book promotion context.",
-        "Content is tied to a book release (The CEO: The Role, the Reality, the Responsibility), introducing potential promotional framing.",
-        "AI is mentioned only as one item on a list of 'emerging issues'; the article has minimal substantive AI content, making the AI Adoption pillar fit weak."
+        "Published date listed as Dec 01, 2026 — likely a metadata error given the arXiv ID format; actual publication date should be verified before citing.",
+        "arXiv preprint; not yet peer-reviewed in a journal.",
+        "Scale validation is China-specific (Weibo corpus, Chinese survey panels); generalizability to other markets should not be assumed.",
+        "Corpus of 595,403 Weibo posts raises platform-representativeness concerns — Weibo skews toward certain demographics and is subject to content moderation that could bias sentiment signals."
       ],
-      "visual_concept": "A single high-backed chair positioned slightly off-center toward the golden-ratio left, photographed at low angle in a spare, boardroom-scale space—bare walls, a long empty table receding into a soft vanishing point behind the chair. The chair is the clear focal subject; the converging lines of the table draw the eye directly to it, emphasizing both authority and isolation. The surrounding environment is minimal—no people, no clutter—so the emptiness around the chair carries the conceptual weight of the role's solitude and its misreading. Lighting is cool and directional, a single overhead source pooling onto the chair's seat, with the far end of the table falling into soft shadow. Palette: muted slate and warm oak tones, formal but not theatrical."
+      "visual_concept": "A single respondent — rendered as a small, precise human silhouette — stands centered in the lower third of the frame, facing a large semi-transparent panel suspended in mid-air at eye level. The panel displays three distinct horizontal bands of soft color, suggesting the three trust dimensions, with no text or icons. Thin converging lines from the edges of the frame draw the eye toward the panel's center. The surrounding space is minimal: a neutral cool-grey interior with no distracting furniture or background elements. Lighting is soft and directional — a diffuse cool-white source from above left pools gently onto the panel, leaving the silhouette in slight shadow, emphasizing the act of evaluation rather than the evaluator."
     },
-    "enriched_at": "2026-09-29",
+    "enriched_at": "2026-12-01",
     "model": "claude-sonnet-4-6",
-    "title": "What New CEOs Get Wrong About the Job"
+    "title": "Public trust in generative artificial intelligence in China: A mixed-methods scale development and validation study"
   },
   "https://hbr.org/podcast/2026/10/how-ai-is-changing-innovation-why-speed-alone-isnt-a-strategy": {
     "data": {
@@ -628,6 +722,38 @@
     "enriched_at": "2026-11-24",
     "model": "claude-sonnet-4-6",
     "title": "Innovation Summit 2026: Block’s Jack Dorsey on Building a Company Around Intelligence"
+  },
+  "https://hbr.org/podcast/2026/11/innovation-summit-2026-fedexs-raj-subramaniam-on-innovating-at-the-speed-of-global-commerce": {
+    "data": {
+      "audience_relevance": {
+        "general_econ_public": "medium",
+        "managers_csuite": "high",
+        "policy_makers": "medium"
+      },
+      "centre_angle": "This podcast episode positions AI as a core operational lever for a large incumbent logistics firm navigating supply-chain volatility. From CAMO's perspective on AI Adoption, the more interesting question is not whether a firm like FedEx uses AI at scale, but how it manages the organizational and executional barriers that typically prevent scale from translating into measurable performance gains—a tension documented in the Deloitte-HKU AI Adoption Index 2026, which found that nearly half of C-suite executives reported AI initiatives falling short of expected ROI despite near-universal adoption. A practitioner account from a CEO of this profile is worth monitoring, but the excerpt is too thin to assess whether the episode offers evidence beyond aspiration.",
+      "claude_summary": "FedEx CEO Raj Subramaniam, speaking at HBR's Innovation Summit 2026, discusses how FedEx deploys AI at scale across global supply chains while maintaining customer focus and the company's founding culture. The conversation covers how the firm innovates rapidly amid shifting trade patterns and logistical complexity. The excerpt is thin—this is a live podcast recording summary, not a research paper or detailed case study—so specific AI applications, outcomes, or organizational changes described in the episode are not available for assessment. What is clear is the framing: AI adoption at an enterprise logistics scale, balanced against cultural continuity and customer-centricity.",
+      "key_takeaway": "AI at enterprise logistics scale is a CEO-level priority, but without detail on what FedEx has actually changed organizationally, the claim of innovation at speed remains unverified.",
+      "matched_camo": [
+        {
+          "id": "deloitte-hku-ai-adoption-index-2026",
+          "reason": "Both address the gap between executive-level AI ambition and realized organizational outcomes, with FedEx's CEO-led narrative sitting squarely in the C-suite adoption framing the Index examines.",
+          "title": "Deloitte-HKU AI Adoption Index 2026: The Paradox of Promise and Performance",
+          "url": "https://camo.hku.hk/ai-adoption-survey/"
+        }
+      ],
+      "pillar": "AI Adoption",
+      "pillar_relevance": 55,
+      "red_flags": [
+        "Source is a podcast episode summary, not a research article or case study—no verifiable data, methodology, or findings are available for assessment.",
+        "RSS excerpt is extremely thin; content of the actual episode is unknown and may not go beyond high-level executive framing.",
+        "Potential for promotional or brand-positive framing given CEO as sole speaker with no disclosed critical interlocutor.",
+        "Not peer-reviewed; anecdotal by nature."
+      ],
+      "visual_concept": "A single large cargo container sits centered in the frame, slightly below mid-height, in a sparse port terminal at dusk. The container is the clear focal subject—its painted steel surface catching warm amber light from low on the left, casting a long cool shadow to the right across an otherwise empty concrete apron. A single vanishing-point perspective line formed by the terminal's painted lane markings draws the eye from the lower foreground directly to the container's front face. The background holds only a soft gradient sky—deep blue fading to amber at the horizon—with no other objects competing for attention. Palette is warm amber against cool blue-grey, conveying scale, logistics, and the tension between mechanical precision and global complexity."
+    },
+    "enriched_at": "2026-12-01",
+    "model": "claude-sonnet-4-6",
+    "title": "Innovation Summit 2026: FedEx’s Raj Subramaniam on Innovating at the Speed of Global Commerce"
   },
   "https://hbr.org/podcast/2026/11/who-will-make-a-great-leader-theres-a-test-for-that": {
     "data": {
@@ -1540,44 +1666,6 @@
     "model": "claude-sonnet-4-6",
     "title": "The algorithm isn’t the advantage–the team is"
   },
-  "https://www.mckinsey.com/industries/healthcare/our-insights/the-ai-powered-future-of-care": {
-    "data": {
-      "audience_relevance": {
-        "general_econ_public": "medium",
-        "managers_csuite": "high",
-        "policy_makers": "high"
-      },
-      "centre_angle": "This McKinsey article argues that AI's entry into outpatient care is not a staffing substitution story but a workflow and accountability redesign story. From CAMO's perspective on AI and jobs, the harder question is how clinical roles, performance accountability, and career incentives shift when AI handles a meaningful share of routine diagnostic and triage work. Our research on AI persuasion and career concerns in medicine ('AI Persuasion, Bayesian Attribution, and Career Concern of Doctors') is directly relevant: when AI performs tasks that once defined clinical expertise, doctors face attribution uncertainty — credit and blame become harder to assign — and that uncertainty shapes whether clinicians adopt AI tools genuinely or defensively.",
-      "claude_summary": "AI could autonomously perform 16 to 22 percent of current US outpatient care, according to McKinsey's analysis of healthcare AI deployment. The article argues that AI will not replace clinicians but will materially improve care quality, expand access, and force structural adjustments across the workforce, payment models, and patient volumes. The implication is that healthcare organizations must rethink staffing ratios, billing codes, and care pathways rather than simply adding AI tools to existing workflows. The piece signals that the productivity gains from AI in medicine are real but will require deliberate organizational redesign to capture without degrading care standards or clinician roles.",
-      "key_takeaway": "AI can already handle up to a fifth of US outpatient care, making workforce and payment redesign an urgent operational priority, not a future planning exercise.",
-      "matched_camo": [
-        {
-          "id": "ai-persuasion-doctors-2025",
-          "reason": "The article's central tension — AI reshaping clinical roles without replacing clinicians — maps directly onto this paper's analysis of how doctors attribute disagreements with AI and how career concerns shape their willingness to defer to or resist algorithmic recommendations.",
-          "title": "AI Persuasion, Bayesian Attribution, and Career Concern of Doctors",
-          "url": "https://camo.hku.hk/ai-persuasion-bayesian-attribution-and-career-concern-of-doctors/"
-        },
-        {
-          "id": "bad-job-economy-2026",
-          "reason": "If AI absorbs the high-skill diagnostic tasks that justify premium clinical compensation, the model predicts pressure to restructure care roles toward lower-effort, lower-wage configurations — a systemic risk the McKinsey article does not fully address.",
-          "title": "Toward a Bad Job Economy: AI Adoption, Agency Costs, and Job Design",
-          "url": "https://camo.hku.hk/toward-a-bad-job-economy-ai-adoption-agency-costs-and-job-design/"
-        }
-      ],
-      "pillar": "AI & Jobs",
-      "pillar_relevance": 72,
-      "red_flags": [
-        "Source is McKinsey Insights, a consultancy with commercial interests in healthcare AI advisory services — potential conflict of interest not disclosed in excerpt.",
-        "The 16–22 percent outpatient care figure is headline-striking but the methodological basis (simulation, expert survey, claims data analysis?) is not described in the excerpt and should be verified before citing.",
-        "Article appears to be gated or requires McKinsey account access, limiting independent verification by readers.",
-        "Authors are unknown, reducing ability to assess expertise or prior positions on the topic."
-      ],
-      "visual_concept": "A single empty clinical consultation chair, centered in the frame at medium scale, positioned in a spare, softly lit examination room with pale grey walls. A narrow band of cool morning light enters from a partially open door in the background, creating a single leading line across the floor that terminates at the chair's base, drawing the eye inward. The surrounding space is uncluttered — one small desk and a monitor visible but out of focus in the background — so the chair reads as both present and unoccupied, suggesting a role in transition rather than a vacancy. Lighting is soft and diffuse with a cool-to-neutral palette, clinical without being cold, avoiding both sterility and warmth."
-    },
-    "enriched_at": "2026-09-29",
-    "model": "claude-sonnet-4-6",
-    "title": "The AI-powered future of care"
-  },
   "https://www.mckinsey.com/industries/industrials/our-insights/the-unit-of-activation-how-industrial-companies-can-make-ai-work": {
     "data": {
       "audience_relevance": {
@@ -1678,38 +1766,6 @@
     "enriched_at": "2026-11-24",
     "model": "claude-sonnet-4-6",
     "title": "Building pharma’s laboratory of the future"
-  },
-  "https://www.mckinsey.com/industries/metals-and-mining/our-insights/harnessing-ai-to-make-mining-safer": {
-    "data": {
-      "audience_relevance": {
-        "general_econ_public": "low",
-        "managers_csuite": "medium",
-        "policy_makers": "medium"
-      },
-      "centre_angle": "This McKinsey article argues that AI can serve as a dual-purpose tool in mining — simultaneously improving worker safety and operational efficiency through predictive monitoring and task automation. From CAMO's perspective on AI adoption, the more consequential question is organizational: how do firms in high-risk, historically manual industries restructure roles, accountability, and human oversight when AI begins mediating safety-critical decisions? The CIMC nano-case offers a relevant precedent — when AI encodes expert knowledge previously held by individuals, the challenge shifts from technical performance to managing the transition in staffing, skill requirements, and managerial span of control.",
-      "claude_summary": "Can AI make mining safer without sacrificing productivity? According to this McKinsey article, the answer is yes — by deploying AI systems that anticipate equipment failures before they occur, detect signs of worker fatigue in real time, and automate tasks too dangerous for human workers. The article argues that the mining sector, historically slow to adopt digital tools, stands to gain on two fronts simultaneously: reducing accident rates and improving operational throughput. The piece is primarily practitioner-oriented and draws on McKinsey's industry work rather than peer-reviewed research. Specific data on safety outcomes or productivity gains are not available from the excerpt, so the strength of the underlying evidence base is unclear.",
-      "key_takeaway": "AI's promise in mining is not just safer worksites but a forced reckoning with how organizations redesign roles and accountability when machines begin monitoring the humans.",
-      "matched_camo": [
-        {
-          "id": "nanocase-cimc-2026",
-          "reason": "Both cases involve AI absorbing tacit, operationally critical knowledge held by experienced workers in industrial settings, raising comparable questions about workforce restructuring and knowledge transferability.",
-          "title": "Scaling Expert Knowledge with AI at CIMC",
-          "url": "https://camo.hku.hk/nanocase-scalingexpertknowledgewithaiatcimc/"
-        }
-      ],
-      "pillar": "AI Adoption",
-      "pillar_relevance": 62,
-      "red_flags": [
-        "Source is McKinsey Insights — a consulting firm publication, not peer-reviewed research; findings likely reflect client work and may not be independently verifiable.",
-        "RSS excerpt is thin; no specific data on safety outcomes, productivity gains, or deployment scale is available to assess evidentiary strength.",
-        "Potential conflict of interest: McKinsey advises mining firms on AI adoption, giving this article an implicit commercial orientation.",
-        "No named authors, limiting accountability for claims made."
-      ],
-      "visual_concept": "A single hard-hatted worker standing in the mid-distance inside a large open-pit mine, positioned off-center to the left using the golden-ratio rule, rendered small against the massive terraced rock walls that rise behind and around them. The eye lands on the figure first, drawn there by the converging diagonal lines of the mine's stepped terraces acting as a single vanishing-point device that pulls perspective toward the worker. The surrounding environment — earth tones of rust, ochre, and grey rock — is kept stark and uncluttered. Soft industrial daylight falls from above and slightly behind, casting a long shadow forward from the figure, emphasizing both human scale and isolation within the landscape. The overall palette is cool-grey rock with warm dust tones at ground level, conveying industrial scale without drama."
-    },
-    "enriched_at": "2026-09-29",
-    "model": "claude-sonnet-4-6",
-    "title": "Harnessing AI to make mining safer"
   },
   "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/navigating-the-ai-infrastructure-mismatch-equinix-ceo-adaire-fox-martin": {
     "data": {
