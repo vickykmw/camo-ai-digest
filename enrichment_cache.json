@@ -68,41 +68,37 @@
     "model": "claude-sonnet-4-6",
     "title": "Can Persona-Prompted LLMs Emulate Subgroup Values? An Empirical Analysis of Generalisability and Fairness in Cultural Alignment"
   },
-  "https://arxiv.org/abs/2606.15960": {
+  "https://arxiv.org/abs/2607.00551": {
     "data": {
       "audience_relevance": {
         "general_econ_public": "medium",
-        "managers_csuite": "high",
+        "managers_csuite": "low",
         "policy_makers": "high"
       },
-      "centre_angle": "This paper argues that AI automation spreads through workflows via contiguous chaining, not task-by-task substitution — meaning the productivity impact of AI depends heavily on how AI-exposed steps are spatially arranged inside a production process, not merely how many there are. From CAMO's perspective on AI adoption, the implication is that firms designing AI rollouts around individual task exposure scores are likely to misread both the speed and distribution of automation gains. CAMO's case evidence from Decathlon China, where AI optimised individual coding tasks but left coordination bottlenecks untouched, illustrates the same structural point from the practitioner side: the gains live in the system architecture, not the task list.",
-      "claude_summary": "When AI automates work, the structure of the workflow matters as much as which individual steps AI can do well. This paper shows that AI tends to execute contiguous 'chains' of steps rather than isolated tasks — and this chaining logic can override simple comparative advantage: a step where humans outperform AI may still be handed to AI because it sits inside a chain of AI-executed steps. The implication is that automation exposure is not just a property of individual tasks but of their neighbours in a sequence. Empirically, steps adjacent to AI-executed steps are themselves more likely to be AI-executed, and gains from improving AI quality can be non-monotone, resembling a productivity J-curve where things get worse before they get better.",
-      "key_takeaway": "Where AI-executable steps cluster in a workflow determines automation outcomes far more than a simple count of how many tasks AI can perform.",
+      "centre_angle": "This study argues that citizens treat conversational AI as a delegation mechanism for political cognitive work—outsourcing information gathering, opinion formation, and even state-mandated writing tasks to AI systems. From CAMO's perspective on AI adoption, the finding matters because it extends the adoption question beyond the firm: the same forces that shape whether employees genuinely use AI tools at work—institutional context, task structure, and incentive environment—appear to govern how citizens engage AI in civic life. The parallel suggests that understanding AI adoption requires attending to the tasks institutions create, not just the technology available.",
+      "claude_summary": "What do people actually ask AI systems about politics? Analyzing three large collections of real user conversations across 41 countries, this study finds that roughly 2 in 5 political requests seek information, while about 1 in 7 ask for an opinion or argument. Crucially, the mix of tasks looks similar in democracies and autocracies—varying more with income and internet access than regime type. Case studies of mainland China and the United States show how institutions shape what AI is used for: in China, 1 in 5 political AI requests were for drafting party-required texts; in the US, the 2024 election result tripled information-seeking about the winner overnight. The core argument: citizens delegate political cognitive work to AI, and the tasks they assign reflect the institutional environment they inhabit.",
+      "key_takeaway": "Citizens use AI as a political task-delegation tool, but what they delegate is determined by their institutional environment far more than by regime type or the AI system itself.",
       "matched_camo": [
         {
-          "id": "nanocase-decathlon-china-2026",
-          "reason": "Both the paper and the Decathlon case converge on the finding that AI's productivity impact is determined by workflow structure and inter-task dependencies rather than the automation of isolated steps.",
-          "title": "Compressing Coordination with AI at Decathlon China",
-          "url": "https://camo.hku.hk/nanocase-compressingcoordinationwithaiatdecathlonchina/"
-        },
-        {
-          "id": "bad-job-economy-2026",
-          "reason": "The chaining model's implication that human-advantaged steps can be reassigned to AI connects directly to CAMO's analysis of how AI reshapes job boundaries and which tasks remain with workers under cost-minimising firm behaviour.",
-          "title": "Toward a Bad Job Economy: AI Adoption, Agency Costs, and Job Design",
-          "url": "https://camo.hku.hk/toward-a-bad-job-economy-ai-adoption-agency-costs-and-job-design/"
+          "id": "nanocase-medtech-2026",
+          "reason": "Both cases show how the institutional or organizational context—mandatory quotas in the medtech case, state-required texts in China's political context—shapes what tasks users actually direct AI toward, often diverging from the technology's intended purpose.",
+          "title": "The Double-Edged Sword of Mandatory AI Adoption at a Leading Medical Device Firm",
+          "url": "https://camo.hku.hk/nanocase-medtech/"
         }
       ],
       "pillar": "AI Adoption",
-      "pillar_relevance": 82,
+      "pillar_relevance": 55,
       "red_flags": [
-        "Working paper on arXiv — not yet peer-reviewed; findings should be treated as preliminary.",
-        "Empirical validation relies on existing automation pattern data whose provenance is not described in the excerpt; readers cannot assess measurement quality from the abstract alone."
+        "Working paper posted to arXiv (econ.GN); not yet peer-reviewed.",
+        "Analysis relies on three public conversation datasets whose representativeness of broader political AI use is difficult to verify.",
+        "Cross-country comparison of 41 nations using conversational AI logs may conflate differences in platform availability and language support with genuine behavioral differences.",
+        "Difference-in-differences design for the US election case study depends on assumptions about parallel trends that cannot be fully validated from the abstract alone."
       ],
-      "visual_concept": "A single long assembly line rendered in cool industrial blues and greys, viewed from a slight elevation at one end so that it recedes toward a vanishing point at the far end of the frame — the line itself acts as the leading device drawing the eye deep into the image. In the foreground, roughly one-third of the line's stations glow with a steady warm amber light (the AI-executed chain), while the remaining stations are lit by cooler, dimmer overhead fluorescents. One human figure stands off-centre at the precise boundary between the lit and unlit sections, small relative to the machinery, looking down the chain. The surrounding space is a spare, uncluttered factory floor with no competing visual elements. Lighting is soft-industrial: diffuse overhead sources with the amber pool providing the only warmth in an otherwise cool, measured palette."
+      "visual_concept": "A single wooden ballot box, centered and filling roughly one-third of the frame, sitting on a plain stone floor in an otherwise bare, high-ceilinged civic hall. Light falls in a single shaft from an unseen high window directly onto the ballot box, leaving the surrounding hall in cool shadow. The stark architectural space—columns receding to a vanishing point behind the box—draws the eye inward toward it. The palette is muted stone grey and warm amber where the light strikes, suggesting institutional weight and quiet deliberation rather than urgency or spectacle."
     },
-    "enriched_at": "2026-10-06",
+    "enriched_at": "2026-12-08",
     "model": "claude-sonnet-4-6",
-    "title": "Chaining Tasks, Redefining Work: A Theory of AI Automation"
+    "title": "Talking Politics with Artificial Intelligence"
   },
   "https://arxiv.org/abs/2607.20781": {
     "data": {
@@ -140,100 +136,6 @@
     "enriched_at": "2026-12-01",
     "model": "claude-sonnet-4-6",
     "title": "The Human-AI Substitution Principle: When will you be replaced by AI in your organization?"
-  },
-  "https://arxiv.org/abs/2610.04125": {
-    "data": {
-      "audience_relevance": {
-        "general_econ_public": "low",
-        "managers_csuite": "low",
-        "policy_makers": "medium"
-      },
-      "centre_angle": "This study demonstrates that LLM self-report and behavioral output are steered by near-orthogonal internal representations, meaning a model's stated dispositions are an unreliable proxy for its actual decision-making behavior. From CAMO's perspective on algorithmic foundations for trustworthy AI-driven decisions, this has direct implications for any organization using LLM self-assessment as a shortcut for auditing agentic AI behavior — a practice that is both common and, on this evidence, structurally flawed. The finding motivates representational audits alongside behavioral evaluation, raising the bar for what counts as adequate AI governance in enterprise deployments.",
-      "claude_summary": "When a large language model says it would take a risk, does that prediction match what it actually does? This study moves beyond black-box prompting to examine the internal representations driving self-reported and behaviorally enacted risk-taking in LLMs. Using activation steering across nine vector-extraction methods and four open-weight models, researchers find that self-report and behavior are governed by near-orthogonal internal directions — meaning the two channels are largely independent. Task-specific directives weakly reach both, but removing surface confounders strips away most of that behavioral effect. Critically, composing one behavior-moving and one self-report-moving direction can deliberately set the two in opposition, producing models that report low risk while acting high-risk (or vice versa) in 69–89% of cases. The finding reframes the self-report–behavior gap as a structural, inspectable representational property rather than a prompting artifact.",
-      "key_takeaway": "An LLM's stated risk appetite and its actual risk-taking behavior are governed by separate internal mechanisms, so asking a model to describe itself is not a reliable substitute for observing what it does.",
-      "matched_camo": [
-        {
-          "id": "ai-persuasion-doctors-2025",
-          "reason": "Both papers probe the gap between what an AI system appears to communicate and what is actually driving its outputs — one through interpretability and attribution in medical AI, the other through internal representational structure in LLMs — with shared implications for how much humans can trust AI self-presentation.",
-          "title": "AI Persuasion, Bayesian Attribution, and Career Concern of Doctors",
-          "url": "https://camo.hku.hk/ai-persuasion-bayesian-attribution-and-career-concern-of-doctors/"
-        }
-      ],
-      "pillar": "AI Algorithms & Data",
-      "pillar_relevance": 72,
-      "red_flags": [
-        "Preprint only — arXiv submission, not peer-reviewed; findings should be treated as preliminary.",
-        "Study is limited to open-weight LLMs; generalizability to closed, commercially deployed models (GPT-4, Claude, Gemini) is not established.",
-        "Activation steering is a research technique not yet standard in enterprise AI auditing contexts; practitioner relevance of the specific methods may be limited for a management audience."
-      ],
-      "visual_concept": "A split rectangular panel, centered in the frame, rendered as a clean architectural cross-section viewed straight on. The left half of the panel is filled with ordered, evenly spaced horizontal lines in cool slate blue — representing stated output — while the right half shows the same lines rotated nearly 90 degrees into near-vertical orientation in warm amber, representing behavioral output. The two sets of lines meet at a sharp vertical seam running down the center of the panel, with a faint shadow cast leftward from that seam as the single compositional device drawing the eye to the divide. The surrounding environment is a flat, off-white surface with no texture or decoration. Lighting is soft and diffuse, slightly cooler on the left, slightly warmer on the right, emphasizing the structural divergence without drama."
-    },
-    "enriched_at": "2026-10-06",
-    "model": "claude-sonnet-4-6",
-    "title": "Representational Control over Self-Report & Behavior Coherence in LLM Risk-Taking"
-  },
-  "https://arxiv.org/abs/2610.04412": {
-    "data": {
-      "audience_relevance": {
-        "general_econ_public": "medium",
-        "managers_csuite": "low",
-        "policy_makers": "high"
-      },
-      "centre_angle": "This thesis asks whether LLMs can act as faithful intermediaries for human preferences in political deliberation — a representational accuracy problem that sits squarely within CAMO's interest in the statistical and algorithmic foundations of trustworthy AI-driven decisions. The findings on prompt-injection vulnerability are particularly instructive: even well-designed aggregation pipelines can be gamed by adversarial inputs, echoing the self-fulfilling and reinforcement biases that CAMO's own algorithmic work has documented in commercial decision systems. The democratic deliberation setting is novel, but the underlying question — under what conditions can an AI system faithfully aggregate heterogeneous human inputs without systematic distortion — is one any organisation deploying AI for preference elicitation or collective sensemaking should take seriously.",
-      "claude_summary": "Can AI-powered digital twins reliably represent citizens' political preferences in collective decision-making? This thesis investigates three dimensions of LLM-based 'augmented democracy': whether personalized digital twins predict individual policy preferences (tested with Brazilian survey data), whether aggregated party-level agents capture intra-party diversity better than official communications (tested with Swiss parliamentary records), and how vulnerable LLM-mediated deliberation is to prompt-injection attacks that distort or suppress viewpoints (tested with UK deliberative experiment data). Across all three, the work finds genuine promise alongside serious risks — particularly that adversarial manipulation of LLM deliberation is feasible and that its effectiveness varies with opinion distribution and rhetorical strategy. A detection-plus-reinforcement-learning pipeline is proposed to improve robustness.",
-      "key_takeaway": "LLMs can approximate collective political preferences, but their deliberative outputs are vulnerable to adversarial manipulation in ways that demand detection and correction mechanisms before any real-world deployment.",
-      "matched_camo": [
-        {
-          "id": "dynamic-selection-2023",
-          "reason": "Both papers are concerned with how endogenous or adversarial inputs to an algorithmic system can systematically bias its outputs — self-fulfilling bias in bandit algorithms maps conceptually onto prompt-injection bias in LLM deliberation pipelines.",
-          "title": "Dynamic Selection in Algorithmic Decision-making",
-          "url": "https://camo.hku.hk/2023-01-dynamic-selection-algorithmic/"
-        }
-      ],
-      "pillar": "AI Algorithms & Data",
-      "pillar_relevance": 62,
-      "red_flags": [
-        "Unpublished thesis posted to arXiv — not peer-reviewed and findings have not undergone formal external scrutiny.",
-        "Empirical bases span three different national contexts (Brazil, Switzerland, UK) with distinct political systems; generalisability across settings is uncertain.",
-        "Abstract does not report effect sizes or confidence intervals for the preference-prediction accuracy claims, making it difficult to assess practical significance.",
-        "The reinforcement-learning robustness pipeline is described as a proposal; it is unclear whether it has been validated against real adversarial actors."
-      ],
-      "visual_concept": "A single large ballot box or classical urn rendered in pale stone, positioned slightly left of center in the frame and occupying the middle ground. Behind it, a single strong vanishing point draws a grid of receding lines — suggesting a chamber floor or tiled civic hall — that converge directly behind the urn, anchoring it as the compositional focus. The surrounding space is sparse and architectural: high bare walls, no figures, no clutter. Lighting is cool and directional, a shaft of daylight entering from the upper right, casting a sharp shadow from the urn leftward across the floor. The palette is muted civic grey and warm ivory, with a faint luminous tint on the urn's surface suggesting something active or contested within it."
-    },
-    "enriched_at": "2026-10-06",
-    "model": "claude-sonnet-4-6",
-    "title": "Large Language Models and Augmented Democracy"
-  },
-  "https://arxiv.org/abs/2610.06240": {
-    "data": {
-      "audience_relevance": {
-        "general_econ_public": "medium",
-        "managers_csuite": "low",
-        "policy_makers": "medium"
-      },
-      "centre_angle": "This paper argues that generative AI has crossed a qualitative threshold: it is no longer merely a tool for analyzing culture but an agent that co-produces it, introducing a reflexivity that makes cultural trajectories fundamentally harder to predict. From CAMO's perspective on algorithmic foundations and trustworthy AI-driven decisions, the implication is sobering—when the measurement instrument and the phenomenon under study are the same system, standard assumptions about stable data-generating processes break down. Organizations and policymakers relying on AI-driven cultural or sentiment analytics should be alert to the possibility that the models informing their decisions are simultaneously reshaping the behavior those models purport to measure.",
-      "claude_summary": "What happens to culture when the tools we use to describe it also generate it? This theoretical paper argues that cognition and culture are not separate phenomena but mutually constitutive: individual thought shapes collective meaning, and collective meaning shapes individual thought. Machine learning methods—embedding models and large generative AI—now make this loop empirically measurable for the first time. The authors use vector geometry to trace conceptual structures across individuals, organizations, and societies, and show that cultural dynamics can predict simultaneous independent discoveries across distant researchers. They then formalize a core risk: as generative AI becomes both the instrument for measuring culture and an active participant in producing it, a 'Heisenberg-like' uncertainty principle emerges—the more precisely AI fixes a culture's current state, the less predictable its trajectory becomes. The paper closes with ethical guidelines on AI-mediated cultural drift and human cultural agency.",
-      "key_takeaway": "Generative AI does not just measure culture—it actively reshapes it, making cultural trajectories less predictable the more precisely AI tries to fix them.",
-      "matched_camo": [
-        {
-          "id": "seesaw-experimentation-2024",
-          "reason": "Both papers grapple with measurement interventions that alter the system being measured—seesaw experimentation shows how optimizing a measured dimension degrades unmeasured ones, which is structurally analogous to the paper's Heisenberg-like principle that fixing a culture's position degrades trajectory prediction.",
-          "title": "Seesaw Experimentation: A/B Tests with Spillovers",
-          "url": "https://camo.hku.hk/2024-03-seesaw-experimentation-ab/"
-        }
-      ],
-      "pillar": "AI Algorithms & Data",
-      "pillar_relevance": 58,
-      "red_flags": [
-        "Preprint only—posted to arXiv, not yet peer-reviewed; theoretical claims have not undergone formal peer scrutiny.",
-        "The abstract is heavily conceptual and metaphor-driven (Heisenberg analogy, 'cultural field'); empirical validation of the core uncertainty principle claim is not evident from the excerpt alone.",
-        "Broad scope spanning philosophy of mind, cultural sociology, and AI may mean conclusions are too general to be actionable for a business or policy audience without significant translation."
-      ],
-      "visual_concept": "A single antique surveyor's theodolite positioned slightly off-center to the left on a plain stone surface, rendered in warm amber light from a low angle source to the right that casts a long clean shadow leftward across the frame. The instrument is the clear focal subject—precise, mechanical, built for fixing positions. Behind it, occupying the right half of the background, a gently blurred wide open landscape recedes toward a soft horizon, the terrain subtly shifting in hue from warm ochre near the instrument to a cooler, indeterminate blue-grey at the vanishing point, suggesting a future that grows less legible the further it extends. The contrast between the crisp clarity of the instrument in the foreground and the dissolving landscape behind it carries the paper's core tension: the act of precise measurement and the loss of predictive certainty. Palette is muted earth tones with a cool gradient horizon; lighting is soft directional daylight, no harsh shadows except the single elongated one from the theodolite."
-    },
-    "enriched_at": "2026-10-06",
-    "model": "claude-sonnet-4-6",
-    "title": "Artificial Intelligence and the New Science of Culture"
   },
   "https://arxiv.org/abs/2610.23025": {
     "data": {
@@ -616,36 +518,168 @@
     "model": "claude-sonnet-4-6",
     "title": "Public trust in generative artificial intelligence in China: A mixed-methods scale development and validation study"
   },
-  "https://hbr.org/podcast/2026/10/how-ai-is-changing-innovation-why-speed-alone-isnt-a-strategy": {
+  "https://arxiv.org/abs/2612.08975": {
+    "data": {
+      "audience_relevance": {
+        "general_econ_public": "low",
+        "managers_csuite": "low",
+        "policy_makers": "low"
+      },
+      "centre_angle": "This study argues that general-purpose AI video tools are insufficient for cross-cultural creative work because they lack mechanisms for creators to steer narrative and cultural framing—not just language. From CAMO's perspective on AI adoption, this points to a recurring challenge: deploying AI effectively requires embedding domain-specific judgment into the tool's design, not simply giving users a powerful baseline model. The finding that cultural distance amplifies the consequences of translation choices has practical implications for firms using AI-generated content in international markets, where miscalibrated defaults carry reputational and commercial costs.",
+      "claude_summary": "Short-form video tools powered by AI tend to default to literal translation, risking cultural stereotypes when content crosses borders. CultureLens is an interactive workbench that lets creators choose among four explicit 'transcreation' modes—Literal, Analogy, Explanation, and Sensation—to steer AI-generated video across cultural contexts. A mixed-methods study with 18 creators and 54 audience members found the tool reduced cognitive load compared to a general-purpose LLM baseline, while audiences perceived fewer cultural stereotypes. A notable finding: effective cross-cultural adaptation requires restructuring the entire narrative framework of a video, not just substituting words. The greater the cultural distance between source and target audience, the more consequential these translation choices become for audience comprehension.",
+      "key_takeaway": "AI video tools that lack explicit cultural steering mechanisms risk producing stereotyped content, and fixing this requires redesigning the narrative structure, not just the words.",
+      "matched_camo": [],
+      "pillar": "AI Adoption",
+      "pillar_relevance": 42,
+      "red_flags": [
+        "Preprint only (arXiv), not yet peer-reviewed.",
+        "Small sample sizes (N=8 formative study, N=18 creators, N=54 audience members) limit generalisability of findings.",
+        "Publication date listed as Dec 08, 2026, which is a future date — provenance and timing should be verified before publication.",
+        "Topical fit with CAMO's four pillars is weak; this is primarily an HCI/creative-tools paper with limited relevance to organizational management, incentives, or labor economics."
+      ],
+      "visual_concept": "A single wide cinema screen, centered and large in the frame, displaying two side-by-side still frames from the same video clip—one flat and literal in muted greys, one richly recomposed with warm amber tones suggesting a different cultural visual grammar. The screen sits in an otherwise sparse, darkened room with a single overhead spotlight pooling directly onto it, drawing the eye. The surrounding space is minimal—bare walls, no distracting elements—so attention stays on the contrast between the two frames. The overall palette is cool and dim except for the warm light on the screen itself, evoking the act of editorial choice and deliberate creative judgment."
+    },
+    "enriched_at": "2026-12-08",
+    "model": "claude-sonnet-4-6",
+    "title": "CultureLens: Steerable Human-AI Video Storytelling with Cultural Transcreation Strategies"
+  },
+  "https://arxiv.org/abs/2612.09242": {
     "data": {
       "audience_relevance": {
         "general_econ_public": "medium",
+        "managers_csuite": "medium",
+        "policy_makers": "high"
+      },
+      "centre_angle": "This paper argues that the feedback loops between markets, regulators, and assurance science create systemic under-investment in AI safety—not through bad intentions, but through structural incentives that reward speed over caution. From CAMO's perspective on AI adoption, this matters at the organizational level: firms operating inside these broader traps face governance environments that may not reliably constrain unsafe deployment, shifting more of the burden onto internal risk management and incentive design. CAMO's work on adoption barriers—including the Deloitte-HKU AI Adoption Index, which identifies organizational and executional failures as the dominant friction in enterprise AI—suggests that governance gaps exist not only at the societal level but deep within the firm itself.",
+      "claude_summary": "Can society's existing institutions—markets, regulators, governments, public opinion—keep pace with AI's growing capabilities before safety governance breaks down? This paper uses causal loop diagrams to map the feedback structures connecting these actors and finds systematic reasons for pessimism. Commercial incentives, competitive pressures, and weaknesses in assurance science interact to create self-reinforcing traps that suppress investment in AI safety even as risks grow. The core argument is that technical assurance alone is insufficient, and that societal mechanisms may be structurally ill-equipped to enforce the patience and coordination needed to develop robust governance before substantially more capable systems emerge. The paper is an argument model, not an empirically validated one.",
+      "key_takeaway": "Commercial and competitive pressures create systemic traps that could prevent society from developing adequate AI safety governance before far more capable systems arrive.",
+      "matched_camo": [
+        {
+          "id": "deloitte-hku-ai-adoption-index-2026",
+          "reason": "Both works identify structural and institutional barriers—not technical ones—as the primary obstacles to responsible AI deployment, though the paper operates at the societal level while the Index focuses on firm-level execution.",
+          "title": "Deloitte-HKU AI Adoption Index 2026: The Paradox of Promise and Performance",
+          "url": "https://camo.hku.hk/ai-adoption-survey/"
+        }
+      ],
+      "pillar": "AI Adoption",
+      "pillar_relevance": 55,
+      "red_flags": [
+        "Not peer-reviewed: this is an arXiv preprint with no indication of journal acceptance.",
+        "The causal loop diagrams are explicitly described as argument models, not empirically validated system models—findings cannot be tested against data as presented.",
+        "The scope (up to artificial superintelligence) may reduce relevance for near-term organizational audiences and risks conflating near-term governance concerns with speculative long-horizon scenarios.",
+        "No institutional affiliation or funding disclosure is visible in the excerpt; potential conflicts of interest cannot be assessed."
+      ],
+      "visual_concept": "A single large regulatory or institutional building—a parliament, standards body, or courthouse—photographed from a low angle, centered in the frame, its facade occupying the middle third of the image. Behind it, stretching to a vanishing point on the horizon, a long straight road narrows into the distance, suggesting the gap between where governance stands and where AI capability is heading. The surrounding environment is spare: flat ground, minimal detail, no crowds. Lighting is cool and overcast, with diffuse grey-blue tones that convey institutional weight without drama. The palette stays desaturated except for a faint amber glow on the building's windows, implying activity inside that may or may not be sufficient to what lies ahead."
+    },
+    "enriched_at": "2026-12-08",
+    "model": "claude-sonnet-4-6",
+    "title": "Societal and organisational drivers in AI safety"
+  },
+  "https://arxiv.org/abs/2612.10071": {
+    "data": {
+      "audience_relevance": {
+        "general_econ_public": "low",
         "managers_csuite": "high",
         "policy_makers": "medium"
       },
-      "centre_angle": "This podcast episode argues that when AI commoditizes the execution of ideas, the scarce resource becomes strategic judgment—knowing which problems to solve and which directions to pursue. From CAMO's perspective on AI adoption, this reframing has real organizational consequences: firms that treat AI as a speed tool without redesigning decision rights and accountability structures risk a flood of low-value output rather than genuine innovation. CAMO's work on the Decathlon China case offers a complementary data point—accelerating task execution without compressing coordination bottlenecks produced only marginal system-level gains, suggesting that the limiting factor in AI-enabled innovation is rarely the technology itself.",
-      "claude_summary": "When AI makes prototyping faster and cheaper for everyone, speed stops being a differentiator. This HBR IdeaCast episode features Cisco's Chief Product Officer Jeetu Patel arguing that the real competitive edge shifts to human judgment and 'taste'—the ability to decide which ideas are worth pursuing—rather than the ability to execute them quickly. Patel also raises the governance side: AI agents introduce new security and oversight requirements that organizations are not yet equipped to handle. The episode frames innovation leadership less as a technical challenge and more as a cultural and strategic one, where experimentation culture and accountability structures matter as much as the tools themselves. Note: this is a podcast episode, so claims are practitioner assertions rather than empirically tested findings.",
-      "key_takeaway": "When AI gives everyone the same execution capability, competitive advantage moves upstream to the quality of human judgment about which problems are worth solving.",
+      "centre_angle": "This paper argues that aligning LLMs to organisational values is better approached through the lens of competence management than through conventional bias-mitigation techniques. From CAMO's perspective on AI adoption, the implication is that the hardest part of deploying AI inside a firm is not technical capacity but cultural fit—a theme consistent with findings from the Deloitte-HKU AI Adoption Index 2026, which identifies organisational and executional barriers, not technical ones, as the primary drag on AI impact. The competence-based framing proposed here offers a practical bridge between what HR functions already know how to do and what AI governance still lacks: a scalable, interpretable way to hold AI outputs accountable to firm-specific standards.",
+      "claude_summary": "How do organisations ensure that large language models (LLMs) actually reflect their specific culture, values, and goals—not just generic societal norms? This paper proposes borrowing from competence management, the HR discipline that maps desired employee behaviours to organisational expectations, and applying the same logic to guide and evaluate LLM outputs. Tested across multiple datasets and languages, the approach produced statistically significant improvements in alignment scores, with human validators agreeing strongly with automated assessments. The method is designed to be interpretable and resource-light, making it accessible to SMEs that cannot afford bespoke fine-tuning or large alignment engineering teams. The core argument: aligning AI to an organisation is fundamentally a management problem, not just a technical one.",
+      "key_takeaway": "Aligning an LLM to your organisation's values is a management challenge that competence frameworks—the same tools HR uses for people—can address more practically than technical bias-mitigation alone.",
       "matched_camo": [
         {
-          "id": "nanocase-decathlon-china-2026",
-          "reason": "Both the episode and the Decathlon case make the same structural point: AI optimizes task execution but the system-level payoff depends on what happens between tasks—coordination, judgment, and strategic prioritization.",
-          "title": "Compressing Coordination with AI at Decathlon China",
-          "url": "https://camo.hku.hk/nanocase-compressingcoordinationwithaiatdecathlonchina/"
+          "id": "deloitte-hku-ai-adoption-index-2026",
+          "reason": "Both works locate the central challenge of enterprise AI in organisational alignment rather than technical capability, with the survey finding cultural resistance and poor data quality as dominant barriers to realising AI's promised value.",
+          "title": "Deloitte-HKU AI Adoption Index 2026: The Paradox of Promise and Performance",
+          "url": "https://camo.hku.hk/ai-adoption-survey/"
         }
       ],
       "pillar": "AI Adoption",
       "pillar_relevance": 72,
       "red_flags": [
-        "Podcast episode, not peer-reviewed or empirically grounded—all claims are practitioner opinion from a single executive (Cisco CPO).",
-        "Potential conflict of interest: Jeetu Patel speaks for a major technology vendor with commercial interests in AI adoption narratives.",
-        "RSS excerpt is thin; substantive claims may not be fully represented here, and the full episode is behind HBR's access wall."
+        "Published date of Dec 08, 2026 appears to be a future date—likely a metadata error; provenance should be verified before citing.",
+        "arXiv preprint; not peer-reviewed at time of indexing.",
+        "Effect size (rank biserial correlation r = .36) is statistically significant but moderate; practical magnitude of alignment improvement in real organisational settings is not independently validated.",
+        "Human validation covers only 8.73% of outputs; broader human evaluation would strengthen reliability claims."
       ],
-      "visual_concept": "A single wooden compass—the drafting instrument—centered slightly left of frame in close-up foreground, resting on a large blank white drafting table that recedes to a vanishing point at the right edge of the image. The compass is the clear focal subject; the empty table surface beyond it is uncluttered and slightly out of focus, emphasizing openness and the problem of choosing direction rather than executing it. A single overhead drafting lamp pools cool white light directly onto the compass, with the surrounding table falling into soft shadow. The palette is spare: warm brass of the compass against the cool grey-white of the table surface, suggesting precision tools in an environment of open, unresolved possibility."
+      "visual_concept": "A single open employee competency card—a crisp, A5-sized document with structured fields—centred in the frame on a plain light-grey desk surface, occupying about a third of the image height. Directly above it, slightly out of focus in the mid-ground, a soft rectangular terminal window displays a few short lines of LLM output, implying dialogue between the document and the model. The compositional device is a gentle pool of cool, diffused daylight falling from the upper left onto the competency card, drawing the eye there first and letting the terminal recede into softer light. The surrounding environment is minimal—bare desk, no clutter—so the contrast between the analogue document and the digital output reads clearly. Palette: muted whites and warm ivories for the card, cool blue-grey tones for the screen glow; overall mood is calm, institutional, and deliberate."
     },
-    "enriched_at": "2026-10-06",
+    "enriched_at": "2026-12-08",
     "model": "claude-sonnet-4-6",
-    "title": "How AI Is Changing Innovation: Why Speed Alone Isn’t a Strategy"
+    "title": "Trustworthy Large Language Models in Organisations: A Competence-Based Alignment Framework"
+  },
+  "https://arxiv.org/abs/2612.10890": {
+    "data": {
+      "audience_relevance": {
+        "general_econ_public": "low",
+        "managers_csuite": "medium",
+        "policy_makers": "high"
+      },
+      "centre_angle": "This paper argues that technical and ethical readiness alone are insufficient for AI to deliver value in public organisations—governance formalisation and workflow integration are the binding constraints. From CAMO's perspective on AI adoption, this maps closely onto a pattern documented in our Deloitte-HKU AI Adoption Index 2026: organisations report near-universal AI access but shallow impact, with the dominant barriers being organisational and executional rather than technical. The urban planning case here adds a public-sector dimension to that finding, suggesting that the accountability gap between AI sponsors and frontline practitioners is a systemic risk, not an edge case.",
+      "claude_summary": "How should public-sector organisations design and govern AI systems so they actually serve people rather than just process information? This paper proposes a 'Human-Oriented AI' framework that maps four layers—technical architecture, institutional governance, ethical responsibility, and public value creation—and tests it against a real deployment of a large language model tool in urban planning. The key finding is sobering: even when technical safeguards and ethical guidelines are in place, meaningful public value and professional trust remain fragile unless accountability policies are formalised, sponsors and practitioners coordinate actively, and AI is integrated into existing workflows. The framework gives practitioners a structured diagnostic for spotting governance gaps before they become operational failures.",
+      "key_takeaway": "Technical safeguards and ethical principles are necessary but not sufficient for AI to generate public value—formalised accountability and genuine workflow integration are the missing pieces most organisations overlook.",
+      "matched_camo": [
+        {
+          "id": "deloitte-hku-ai-adoption-index-2026",
+          "reason": "Both works identify organisational and governance failures—not technical shortcomings—as the primary obstacle to AI delivering on its promise, though the Index focuses on private-sector C-suite executives while this paper examines public-sector deployment.",
+          "title": "Deloitte-HKU AI Adoption Index 2026: The Paradox of Promise and Performance",
+          "url": "https://camo.hku.hk/ai-adoption-survey/"
+        },
+        {
+          "id": "nanocase-medtech-2026",
+          "reason": "The MedTech case illustrates how the absence of well-designed accountability policies and incentive structures undermines genuine AI use—a micro-level instance of the governance fragility this paper identifies at the system design level.",
+          "title": "The Double-Edged Sword of Mandatory AI Adoption at a Leading Medical Device Firm",
+          "url": "https://camo.hku.hk/nanocase-medtech/"
+        }
+      ],
+      "pillar": "AI Adoption",
+      "pillar_relevance": 72,
+      "red_flags": [
+        "Preprint only (arXiv, not peer-reviewed); findings should be treated as preliminary until published in a refereed venue.",
+        "The empirical base is a single urban planning case study, which limits generalisability across public-sector contexts.",
+        "The publication date listed (Dec 08, 2026) is in the future relative to the current date, suggesting a possible metadata error or pre-scheduled posting—editor should verify."
+      ],
+      "visual_concept": "A single architectural cross-section diagram of a mid-rise civic building, centered and occupying two-thirds of the frame, rendered in cool blueprint-blue tones on a pale grey background. The building is sliced vertically to reveal four distinct horizontal floor layers—each subtly differentiated by shade, from deep navy at the base to soft slate at the top—suggesting stacked governance levels without any text labels. A single vertical column of soft white light runs up through the centre of the cross-section from ground floor to rooftop, acting as the leading line that connects all layers and draws the eye upward. The surrounding space is minimal—no street detail, no people—keeping attention on the layered interior structure. Lighting is diffuse and cool, evoking institutional clarity rather than warmth, with gentle shadow gradients between floors to reinforce the sense of distinct but interdependent strata."
+    },
+    "enriched_at": "2026-12-08",
+    "model": "claude-sonnet-4-6",
+    "title": "Human-Oriented AI for Public Value: A Socio-Technical Framework for Designing and Governing AI Systems"
+  },
+  "https://arxiv.org/abs/2612.11288": {
+    "data": {
+      "audience_relevance": {
+        "general_econ_public": "high",
+        "managers_csuite": "medium",
+        "policy_makers": "high"
+      },
+      "centre_angle": "This perspective argues that AI exposure indices answer the wrong question: they identify where AI could act on work, but say nothing about whether, when, or how organizations will actually restructure tasks and jobs. From CAMO's research perspective on AI and jobs, the distinction matters enormously for policy and management practice — adoption context, incentive structures, and organizational friction determine real outcomes far more than technical capability overlap. CAMO's work on the hidden social penalties of AI use at work ('Research: The Hidden Penalty of Using AI at Work') illustrates exactly this gap: even where AI is technically available, organizational and social dynamics can suppress genuine adoption, rendering exposure-based forecasts doubly unreliable.",
+      "claude_summary": "AI exposure scores — the indices that estimate how many jobs or tasks could be affected by AI — are routinely misread as forecasts of job loss. This perspective paper argues they are not. The authors identify four measurement failures: vague definitions of what is being exposed, missing uncertainty bounds, overly rigid task taxonomies, and the near-total absence of adoption context. Better measures, they contend, would use activity-level representations of work, continuous semantic overlap scores between tasks and AI capabilities, and explicit confidence intervals. The paper also proposes a research agenda connecting exposure to actual adoption, task restructuring, and eventual job change — and urges policymakers to treat exposure scores as inputs to analysis, not conclusions about employment futures.",
+      "key_takeaway": "AI exposure scores flag where change is possible, not where it is happening — policymakers and managers who treat them as employment forecasts are drawing conclusions the data cannot support.",
+      "matched_camo": [
+        {
+          "id": "hidden-penalty-ai-work-2025",
+          "reason": "Both works center on the gap between AI availability and actual workplace adoption, with CAMO's study providing empirical evidence of a social mechanism — competence penalties — that exposure models systematically ignore.",
+          "title": "Research: The Hidden Penalty of Using AI at Work",
+          "url": "https://camo.hku.hk/2025-02-research-hidden-penalty/"
+        },
+        {
+          "id": "bad-job-economy-2026",
+          "reason": "The paper's call for research linking exposure to job restructuring and wage outcomes connects directly to CAMO's theoretical model of how AI adoption reshapes job design and compensation through principal-agent dynamics, moving well beyond raw exposure counts.",
+          "title": "Toward a Bad Job Economy: AI Adoption, Agency Costs, and Job Design",
+          "url": "https://camo.hku.hk/toward-a-bad-job-economy-ai-adoption-agency-costs-and-job-design/"
+        }
+      ],
+      "pillar": "AI & Jobs",
+      "pillar_relevance": 88,
+      "red_flags": [
+        "Perspective paper rather than primary empirical study — conclusions rest on synthesis and argument, not new data.",
+        "arXiv preprint dated December 2026, which appears to be a future date; publication date should be verified before citing.",
+        "Abstract excerpt is relatively thin on methodological specifics, making some claims difficult to fully evaluate from the available text."
+      ],
+      "visual_concept": "A single large analog measuring gauge — the kind used in industrial or engineering contexts — positioned slightly left of center in the frame, filling roughly a third of the image height. The gauge needle points ambiguously to a mid-range zone marked with a wide band of overlapping colors (amber shading into grey) rather than a clear red or green sector, making the reading genuinely unresolvable. A single shaft of cool directional light falls onto the gauge face from the upper right, creating crisp shadow on the surrounding plain matte wall behind it, so the wall recedes entirely and the eye stays on the instrument. The environment is minimal — a bare institutional wall, slightly warm grey — with no other objects competing for attention. Overall palette is cool and muted with the gauge face as the only bright focal element, suggesting precision instruments that nonetheless fail to deliver a definitive answer."
+    },
+    "enriched_at": "2026-12-08",
+    "model": "claude-sonnet-4-6",
+    "title": "Exposed does not mean hosed: understanding AI potential at work"
   },
   "https://hbr.org/podcast/2026/10/how-ai-is-changing-strategy-rethinking-what-your-business-is-designed-to-do": {
     "data": {
@@ -785,43 +819,6 @@
     "enriched_at": "2026-11-24",
     "model": "claude-sonnet-4-6",
     "title": "Who Will Make a Great Leader? There’s a Test for That."
-  },
-  "https://sloanreview.mit.edu/article/how-to-outcompete-your-clients-ai/": {
-    "data": {
-      "audience_relevance": {
-        "general_econ_public": "medium",
-        "managers_csuite": "high",
-        "policy_makers": "medium"
-      },
-      "centre_angle": "This article surfaces a structural shift in professional services: AI is not just changing what workers do inside firms, it is relocating tasks across firm boundaries — pulling work from outside counsel back in-house and reshaping the market for expert labor. From CAMO's perspective on AI & Jobs, this mirrors the displacement logic explored in our research on the hidden social penalties of AI use: the question is not only whether professionals can do the work, but whether clients will continue to pay for it once AI lowers the cost of doing it themselves. The careers most at risk are those whose value proposition rests on routine expert execution rather than judgment under genuine uncertainty.",
-      "claude_summary": "When clients deploy generative AI to handle work they previously outsourced, professional service firms face direct displacement. This article examines how outside counsel at a real estate investment firm lost lease-review work to the client's in-house AI, and asks what service providers must do to remain competitive. The core argument is that professionals need to identify where AI-assisted clients still have blind spots — complexity, judgment calls, cross-jurisdictional risk — and reposition their value accordingly. The article is based on practitioner observation rather than systematic research, and the RSS excerpt is thin, so specific prescriptions cannot be confirmed without full access.",
-      "key_takeaway": "When clients gain AI capable of handling routine expert work in-house, professional service providers must reanchor their value on judgment under complexity — or lose the mandate entirely.",
-      "matched_camo": [
-        {
-          "id": "hidden-penalty-ai-work-2025",
-          "reason": "Both pieces examine how AI reshapes the perceived and actual value of professional expertise — one inside the firm, the other across firm boundaries — raising parallel questions about where expert credibility survives AI diffusion.",
-          "title": "Research: The Hidden Penalty of Using AI at Work",
-          "url": "https://camo.hku.hk/2025-02-research-hidden-penalty/"
-        },
-        {
-          "id": "bad-job-economy-2026",
-          "reason": "The article's premise — that AI erodes the commercial rationale for high-skill outsourced work — parallels CAMO's finding that AI disproportionately lowers the cost of satisfactory performance, compressing returns on expertise and potentially degrading job quality across the market.",
-          "title": "Toward a Bad Job Economy: AI Adoption, Agency Costs, and Job Design",
-          "url": "https://camo.hku.hk/toward-a-bad-job-economy-ai-adoption-agency-costs-and-job-design/"
-        }
-      ],
-      "pillar": "AI & Jobs",
-      "pillar_relevance": 72,
-      "red_flags": [
-        "Article appears to be paywalled on MIT Sloan Management Review — full text unverifiable from excerpt alone.",
-        "Analysis is practitioner-observed and opinion-led rather than based on systematic empirical research; findings may not generalize.",
-        "One co-author (Olivier Laplace) is identified as a partner at a venture firm (Vi Partners), which could introduce perspective bias toward incumbent disruption narratives."
-      ],
-      "visual_concept": "A single wooden door, slightly ajar, centered in the frame at roughly two-thirds height, set into a plain whitewashed corridor that recedes to a vanishing point directly behind the door — the leading lines of the corridor walls pulling the eye to the threshold. On the near side of the door, a neat stack of paper folders sits on the floor, slightly out of focus in the foreground; on the far side, through the gap, only clean empty space is visible. Lighting is cool and diffuse, northern-office daylight, with soft shadow falling away from the door into the corridor behind it. The palette is muted grey-white with a single warm ochre edge on the door itself, suggesting both transition and absence."
-    },
-    "enriched_at": "2026-10-06",
-    "model": "claude-sonnet-4-6",
-    "title": "How to Outcompete Your Client’s AI"
   },
   "https://sloanreview.mit.edu/article/is-hr-tech-undermining-your-strategy/": {
     "data": {
@@ -1236,82 +1233,6 @@
     "enriched_at": "2026-11-03",
     "model": "claude-sonnet-4-6",
     "title": "Agentic AI in strategic sourcing: Hype or hero?"
-  },
-  "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/ai-is-changing-how-we-work-is-your-organization-ready": {
-    "data": {
-      "audience_relevance": {
-        "general_econ_public": "medium",
-        "managers_csuite": "high",
-        "policy_makers": "medium"
-      },
-      "centre_angle": "This McKinsey piece raises a question CAMO's own survey evidence takes seriously: AI adoption at the tool level consistently outpaces readiness at the organizational level. The Deloitte-HKU AI Adoption Index 2026 found that the dominant barriers to realizing AI value are organizational and executional — siloed departments, cultural resistance, and poor data quality — not technical limitations. The implication is that leaders who treat AI as an infrastructure problem, rather than a job-design and coordination problem, are likely to keep reporting the ROI gap that nearly half of C-suite executives in that survey acknowledged.",
-      "claude_summary": "As AI reshapes roles and workflows, organizations face a structural question that goes beyond tool adoption: how to redesign jobs, teams, and operating models for a fundamentally different era of work. The article, from McKinsey's People & Organization practice, argues that leaders must move from ad hoc AI experimentation to deliberate rethinking of how work is organized. The RSS excerpt is brief and the full article is not reproduced here, so specific findings cannot be confirmed. Based on available signals, the piece appears to address workforce readiness, role redefinition, and organizational design — themes that sit squarely at the intersection of AI adoption and job architecture.",
-      "key_takeaway": "Realizing AI's organizational value requires redesigning jobs and coordination structures, not just deploying new tools.",
-      "matched_camo": [
-        {
-          "id": "deloitte-hku-ai-adoption-index-2026",
-          "reason": "Both the article and the Index centre on the gap between AI's promise and measurable organizational outcomes, attributing shortfalls to structural and executional rather than technical barriers.",
-          "title": "Deloitte-HKU AI Adoption Index 2026: The Paradox of Promise and Performance",
-          "url": "https://camo.hku.hk/ai-adoption-survey/"
-        },
-        {
-          "id": "bad-job-economy-2026",
-          "reason": "The article's focus on rethinking jobs and teams under AI connects directly to this paper's formal analysis of how AI reshapes job design, compensation structures, and the quality of work available to employees.",
-          "title": "Toward a Bad Job Economy: AI Adoption, Agency Costs, and Job Design",
-          "url": "https://camo.hku.hk/toward-a-bad-job-economy-ai-adoption-agency-costs-and-job-design/"
-        }
-      ],
-      "pillar": "AI Adoption",
-      "pillar_relevance": 72,
-      "red_flags": [
-        "RSS excerpt is very thin — specific findings, data, or methodology cannot be verified from available text alone; summary and pillar relevance are provisional.",
-        "McKinsey Insights is a practitioner publication, not peer-reviewed; findings may reflect consulting framing rather than independent research.",
-        "Potential conflict of interest: McKinsey's People & Organization practice sells workforce transformation services directly relevant to the article's recommendations.",
-        "Paywalled or registration-gated content likely; full article not confirmed accessible."
-      ],
-      "visual_concept": "A single empty mid-century office chair — wooden, simple, slightly worn — positioned off-center toward the golden-ratio left third of the frame, viewed from a low angle so it occupies the middle ground against a wide, spare open-plan workspace receding behind it. A single overhead pendant light pools down onto the chair, leaving the background in soft, graduated shadow. The surrounding environment is minimal: bare desks, no people, neutral grey-beige tones that suggest a workplace in transition rather than abandonment. Lighting is cool and diffuse with one warm accent from the pendant, conveying quiet structural change rather than crisis."
-    },
-    "enriched_at": "2026-10-06",
-    "model": "claude-sonnet-4-6",
-    "title": "AI is changing how we work. Is your organization ready?"
-  },
-  "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/ai-is-changing-work-now-it-has-to-change-the-organization": {
-    "data": {
-      "audience_relevance": {
-        "general_econ_public": "low",
-        "managers_csuite": "high",
-        "policy_makers": "medium"
-      },
-      "centre_angle": "This McKinsey article argues that the structural redesign of organizations — not further investment in individual AI tools — is the next critical frontier for enterprise AI value. From CAMO's perspective on AI adoption, this resonates with a pattern evident across our case research: organizations that automate tasks without rethinking coordination architecture see bounded gains. Our Decathlon China case illustrates exactly this — coding efficiency rose 20–40%, yet overall delivery speed improved only 10–15% because the bottleneck was coordination between tasks, not execution of them. The implication for leaders is that agentic AI raises the stakes on organizational design decisions that most firms have yet to seriously address.",
-      "claude_summary": "Enterprise AI has moved through an initial phase of equipping individuals with better tools. The larger gains, McKinsey argues, now require redesigning the organization itself — its structures, roles, and decision-making architecture — to accommodate agentic AI systems that act, coordinate, and execute across functions. The article contends that firms still operating AI as a layer on top of existing org designs will capture only a fraction of the available value. The shift being described is from AI-as-tool to AI-as-organizational-actor, with implications for how work is divided, how accountability is assigned, and how managers oversee processes they no longer fully execute. The excerpt is brief, so specific empirical claims cannot be verified from available text.",
-      "key_takeaway": "Capturing the full value of agentic AI requires redesigning organizational structures and accountability, not just deploying better tools on top of existing ones.",
-      "matched_camo": [
-        {
-          "id": "nanocase-decathlon-china-2026",
-          "reason": "Directly illustrates the article's core claim: task-level AI efficiency does not translate to organizational-level gains without structural redesign of coordination.",
-          "title": "Compressing Coordination with AI at Decathlon China",
-          "url": "https://camo.hku.hk/nanocase-compressingcoordinationwithaiatdecathlonchina/"
-        },
-        {
-          "id": "deloitte-hku-ai-adoption-index-2026",
-          "reason": "CAMO's own C-suite survey finds that the dominant barriers to AI value are organizational and executional — siloed departments, cultural resistance, poor data quality — mirroring McKinsey's argument that org design is the binding constraint.",
-          "title": "Deloitte-HKU AI Adoption Index 2026: The Paradox of Promise and Performance",
-          "url": "https://camo.hku.hk/ai-adoption-survey/"
-        }
-      ],
-      "pillar": "AI Adoption",
-      "pillar_relevance": 82,
-      "red_flags": [
-        "RSS excerpt only — no access to full article text; specific claims, data, and methodology cannot be verified.",
-        "McKinsey Insights is a consulting firm's proprietary publication, not peer-reviewed; findings may reflect advisory positioning.",
-        "No named authors listed; provenance and methodology of any underlying research are unclear.",
-        "Potential conflict of interest: McKinsey sells organizational redesign services, which aligns commercially with the article's argument."
-      ],
-      "visual_concept": "A single mid-sized organizational chart — rendered as a clean three-dimensional physical object, like a white architectural model — positioned slightly off-center to the left in the frame at eye level, with one central node visibly enlarged and pulling surrounding nodes toward it by taut lines suggesting structural tension. The environment is a spare, neutral gray studio surface, kept empty so no element competes with the model. A single overhead directional light casts a sharp shadow from the model directly downward and to the right, giving the flat diagram tactile weight and implying that structure has real-world consequences. The palette is cool white and slate gray with a single warm amber accent light catching the enlarged central node, drawing the eye there first. The mood is architectural and deliberate — analytical, not dramatic."
-    },
-    "enriched_at": "2026-10-06",
-    "model": "claude-sonnet-4-6",
-    "title": "AI is changing work. Now it has to change the organization"
   },
   "https://www.mckinsey.com/capabilities/quantumblack/our-insights/reinventing-business-planning-with-agentic-ai": {
     "data": {
