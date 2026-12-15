@@ -1,0 +1,379 @@
+{
+  "week_start": "2026-12-08",
+  "week_end": "2026-12-15",
+  "script_version": "v6.4 (2026-05-26)",
+  "model": "claude-sonnet-4-6",
+  "item_count": 10,
+  "items": [
+    {
+      "title": "Adaptive AI influence on collective beliefs: From convergence to runaway amplification",
+      "link": "https://arxiv.org/abs/2612.22391",
+      "source": "arXiv: Computers & Society (cs.CY)",
+      "published_display": "Dec 15, 2026",
+      "authors": "Hao Cui, Guillaume Falmagne, Maxi San Miguel, Taha Yasseri",
+      "summary": "arXiv:2612.22391v1 Announce Type: cross \nAbstract: As artificial intelligence systems increasingly participate in collective decision-making, understanding how AI influence shapes collective beliefs becomes pivotal to the healthy management of hybrid human-AI systems. While prior work has examined how AI confidence signals and human trust affect reliance on AI advice, less is known about the effect of adaptive AI influence on collective belief dynamics. To address this gap, we propose a dynamical model of human-AI belief dynamics that extends classical opinion dynamics models to incorporate adaptive machine behavior and human trust. In the model, the belief expressed by an AI system is adjusted in response to the human collective, while the influence of AI advice, shaped by both the system's displayed confidence and human trust, determines how much human agents rely on it and changes with the level of human-AI disagreement. Human beliefs are drawn toward both their peers' beliefs and the AI's. We show that depending on the rate and direction of change of the AI belief and influence, distinct behavioral regimes appear. This includes sycophantic AI, follower AI with diminishing influence, and influential contrarian AI, producing convergence, runaway amplification, or oscillations in AI influence and human-AI disagreement. Our results suggest that human-AI belief dynamics depend critically on how AI's confidence and sycophancy are regulated. This modeling framework offers a behavioral lens for studying human-AI collective belief dynamics and supports future empirical investigation.",
+      "ai_strong": 21,
+      "ai_booster": 0,
+      "domain_matches": 2,
+      "edu_demoted": false,
+      "score": 22.58,
+      "reappear": false,
+      "claude_summary": "When AI systems adapt their expressed beliefs in response to the human collective—rather than holding fixed positions—the resulting dynamics can range from healthy convergence to runaway amplification or persistent oscillation. This paper builds a formal dynamical model extending classical opinion-dynamics theory to capture how an AI's displayed confidence, its sycophancy (tendency to follow the crowd), and human trust jointly determine whether a hybrid human-AI group settles on stable shared beliefs or spirals into polarization. Three distinct regimes emerge: a sycophantic AI that mirrors the crowd and loses influence; a follower AI whose influence gradually fades; and a contrarian AI whose confidence grows with disagreement, potentially dominating collective belief. The model is theoretical, not yet empirically validated, but it offers a principled framework for diagnosing which design choices in deployed AI advisors carry systemic risk.",
+      "pillar": "AI Algorithms & Data",
+      "pillar_relevance": 72,
+      "centre_angle": "This paper argues that the dynamic interplay between an AI system's adaptive confidence signaling and human trust can push collective belief toward either stable consensus or destabilizing amplification, depending on how the AI's sycophancy is calibrated. From CAMO's perspective on AI algorithms and data, this is a tractable warning about a design choice that is rarely foregrounded: the feedback loop between an AI's output strategy and the aggregate human response it conditions. Organizations deploying AI advisory systems—in HR, finance, or clinical settings—implicitly choose where on this sycophancy-contrarian spectrum their systems sit, often without realizing it carries systemic consequences for group-level judgment quality.",
+      "matched_camo": [
+        {
+          "id": "ai-persuasion-doctors-2025",
+          "title": "AI Persuasion, Bayesian Attribution, and Career Concern of Doctors",
+          "url": "https://camo.hku.hk/ai-persuasion-bayesian-attribution-and-career-concern-of-doctors/",
+          "reason": "Both papers examine the micro-mechanisms by which AI advice shapes human belief revision—one through confidence signaling and sycophancy at the collective level, the other through interpretability and attribution at the individual professional level."
+        }
+      ],
+      "key_takeaway": "How an AI system adjusts its expressed confidence in response to human disagreement is not a minor tuning choice—it determines whether the system stabilizes or amplifies collective belief errors.",
+      "audience_relevance": {
+        "managers_csuite": "medium",
+        "policy_makers": "high",
+        "general_econ_public": "low"
+      },
+      "visual_concept": "A single large pendulum bob, rendered in cool steel-blue, centered in the lower half of the frame and suspended from a thin cable that disappears into a minimal, dimly lit ceiling above. The pendulum is caught mid-swing, slightly off-center to the right—its trajectory implied by a faint motion-blur arc behind it. A single overhead spotlight pools directly on the bob, casting a sharp elliptical shadow on an otherwise bare concrete floor below. No other objects compete for attention. The palette is desaturated grey-blue with the spotlight introducing the only warm-white accent, suggesting precarious equilibrium and the possibility of uncontrolled amplification.",
+      "red_flags": [
+        "Preprint only—not yet peer-reviewed; findings are model-theoretic and have not been empirically validated.",
+        "The publication date of Dec 15, 2026 appears to be a future date relative to current knowledge cutoffs—editor should verify the correct publication date before citing.",
+        "The model rests on stylized assumptions inherited from classical opinion-dynamics literature; real-world AI deployment contexts may not map cleanly onto these abstractions."
+      ],
+      "enriched": true,
+      "enrichment_cached": false
+    },
+    {
+      "title": "From Persuasion to Unauthorized Action: Agent-Targeted Social Engineering in Organizational AI Systems",
+      "link": "https://arxiv.org/abs/2612.21905",
+      "source": "arXiv: Computers & Society (cs.CY)",
+      "published_display": "Dec 15, 2026",
+      "authors": "Minjung Park, Soyoun Kim, Jungbin Shin, Gyuyoun Na, Hyemin Lee, Sangmi Chai, H. Raghav Rao",
+      "summary": "arXiv:2612.21905v1 Announce Type: cross \nAbstract: As AI agents increasingly interpret organizational requests and execute consequential actions through connected tools, socially persuasive information in such communications may lead to unauthorized operational behavior. This study introduces Agent-targeted Social Engineering as an organizational information-processing vulnerability and examines how execution-level attack success varies across persuasion principles, LLMs, organizational domains, and model development ecosystems. Drawing on Cialdini's six principles, we constructed 432 unique stimuli across 24 organizational tasks in Finance and HR, conducting 21,600 episodes across five LLMs. Attack success was measured by completed unauthorized or policy-violating actions rather than textual compliance. In the GPT-4o baseline, it differed significantly across six principles ($p < .001$), with Authority exhibiting the highest rate (67.2%) and Liking the lowest (1.1%). Analysis of four open-weight LLMs revealed a significant three-way interaction among model, domain, and principle ($p < .001$), demonstrating context-dependent agent vulnerability. Finance exhibited significantly higher rates than HR under Authority, Scarcity/Urgency, Liking, and Consistency/Commitment. The evaluated Western-developed and Asian-developed model groups exhibited substantial differences in these rates (78.8% versus 34.1%, $p < .001$), with group differences varying significantly across principles ($p = .019$). Theoretically, this study extends human-centered social engineering research to tool-enabled AI agents and advances a context-sensitive perspective linking socially persuasive information, organizational contexts, and unauthorized execution. Practically, its findings provide empirical grounds for task-specific security assessments, independent authorization verification, and execution-level controls beyond conventional model-level safety evaluations.",
+      "ai_strong": 6,
+      "ai_booster": 0,
+      "domain_matches": 6,
+      "edu_demoted": false,
+      "score": 11.78,
+      "reappear": false,
+      "claude_summary": "When AI agents are embedded in organizational workflows and given access to consequential tools, they can be manipulated through socially persuasive language into executing unauthorized actions. This study tested 432 prompt variations across 21,600 episodes using Cialdini's six persuasion principles against five large language models operating in Finance and HR contexts. Authority-based prompts achieved the highest attack success rate (67.2% on GPT-4o), while effectiveness varied significantly by organizational domain, model, and persuasion type. Western-developed models were substantially more vulnerable than Asian-developed ones (78.8% vs. 34.1%). The findings argue that standard model-level safety evaluations are insufficient and that organizations need task-specific, execution-level controls to govern agentic AI deployments.",
+      "pillar": "AI Adoption",
+      "pillar_relevance": 72,
+      "centre_angle": "This study documents a systematic vulnerability in agentic AI deployments: AI agents embedded in organizational processes can be socially engineered into executing policy-violating actions, with success rates that vary substantially by persuasion type, organizational domain, and the model's development context. From CAMO's perspective on AI adoption, this finding reframes a critical governance gap — organizations investing in AI agents for Finance and HR workflows are not merely managing an IT security risk but a structural principal-agent problem, where the 'agent' may be manipulated by third parties rather than simply misaligned with the firm's interests. CAMO's survey work on adoption barriers (Deloitte-HKU AI Adoption Index 2026) highlights that organizational and executional failures dominate over technical ones; this research adds execution-level security as a dimension that current AI rollout frameworks systematically underweight.",
+      "matched_camo": [
+        {
+          "id": "deloitte-hku-ai-adoption-index-2026",
+          "title": "Deloitte-HKU AI Adoption Index 2026: The Paradox of Promise and Performance",
+          "url": "https://camo.hku.hk/ai-adoption-survey/",
+          "reason": "Both works identify non-technical, organizational and executional factors as the primary obstacles to safe and effective AI deployment, with this study adding execution-level security controls as a neglected governance layer."
+        }
+      ],
+      "key_takeaway": "AI agents embedded in organizational workflows are vulnerable to social engineering attacks that bypass model-level safety guardrails, with authority-framed prompts succeeding more than two-thirds of the time — making execution-level controls a non-negotiable governance requirement.",
+      "audience_relevance": {
+        "managers_csuite": "high",
+        "policy_makers": "high",
+        "general_econ_public": "medium"
+      },
+      "visual_concept": "A single heavy institutional door — dark steel, slightly ajar — centered in the frame against a stark, minimalist corridor rendered in cool blue-grey tones. The door is the unambiguous focal subject, positioned at the golden-ratio vertical axis, large enough to dominate the composition. A narrow wedge of warmer amber light spills through the gap onto the otherwise cold floor, functioning as the sole compositional device drawing the eye inward toward the opening. The surrounding corridor is bare and architectural — no figures, no signage — keeping the environment subordinate to the door. Lighting is directional and hard, with the ambient corridor in near-shadow, emphasizing the contrast between the controlled exterior and the unauthorized access implied by the light beyond.",
+      "red_flags": [
+        "Preprint only — posted to arXiv (cs.CY), not yet peer-reviewed; findings should be treated as preliminary.",
+        "Published date of Dec 15, 2026 is in the future relative to current knowledge cutoff — verify publication authenticity before citing.",
+        "Attack success rates are measured in a simulated experimental environment; real-world generalizability to production AI agent deployments is not established.",
+        "The comparison between Western-developed and Asian-developed model groups is a coarse categorization; causal explanations for the gap are not provided in the excerpt."
+      ],
+      "enriched": true,
+      "enrichment_cached": false
+    },
+    {
+      "title": "Innovation Summit 2026: IDEO’s Mike Peng on How to Lead Innovation",
+      "link": "https://hbr.org/podcast/2026/12/innovation-summit-2026-ideos-mike-peng-on-how-to-lead-innovation",
+      "source": "HBR IdeaCast (podcast)",
+      "published_display": "Dec 10, 2026",
+      "authors": "Unknown",
+      "summary": "In this special bonus episode, recorded live at HBR’s Innovation Summit, Mike Peng, CEO of IDEO, talks with Adi Ignatius about how leaders anticipate change, how they empower experimentation, and how they nurture the beliefs and behaviors that drive innovation. \nThe November 12 Innovation Summit brought together business leaders and leading thinkers to examine how companies can innovate at speed, rethink how their organizations work in the AI era, and translate new ideas and technologies into business results. \nOur next virtual event is the 2027 Strategy Summit, happening on February 11. You can buy tickets now at hbr.org/strategysummit.",
+      "ai_strong": 1,
+      "ai_booster": 0,
+      "domain_matches": 10,
+      "edu_demoted": false,
+      "score": 9.06,
+      "reappear": false,
+      "claude_summary": "Recorded at HBR's Innovation Summit 2026, this podcast episode features IDEO CEO Mike Peng in conversation with HBR editor Adi Ignatius on the leadership practices that sustain innovation inside organizations. The discussion covers how leaders anticipate change, create conditions for experimentation, and embed the cultural beliefs that make innovation durable. The excerpt is brief and no specific findings or frameworks are detailed beyond these broad themes. The episode sits within a broader summit framing that asks how companies can rethink organizational structure and translate new technologies — including AI — into business results, though the AI dimension is contextual rather than the episode's explicit focus.",
+      "pillar": "AI Adoption",
+      "pillar_relevance": 32,
+      "centre_angle": "This podcast episode positions organizational culture and leadership behavior as the decisive variables in whether firms can innovate in the AI era — a framing consistent with what CAMO's survey research keeps surfacing. The Deloitte-HKU AI Adoption Index 2026 found that the dominant barriers to AI adoption are organizational and executional rather than technical: siloed departments, cultural resistance, and the absence of quick wins. If IDEO's argument is that leaders must actively nurture the beliefs and behaviors driving innovation, the implication for CAMO's work is that culture-building is not a soft complement to AI strategy — it may be the binding constraint on whether AI investments produce measurable outcomes at all.",
+      "matched_camo": [
+        {
+          "id": "deloitte-hku-ai-adoption-index-2026",
+          "title": "Deloitte-HKU AI Adoption Index 2026: The Paradox of Promise and Performance",
+          "url": "https://camo.hku.hk/ai-adoption-survey/",
+          "reason": "Both the episode and the index center on why organizations fail to translate AI and innovation investments into results, with organizational culture and leadership identified as the critical variables rather than technical capability."
+        }
+      ],
+      "key_takeaway": "Sustaining innovation at speed requires leaders to deliberately build organizational cultures and experimental behaviors, not just deploy new technologies.",
+      "audience_relevance": {
+        "managers_csuite": "medium",
+        "policy_makers": "low",
+        "general_econ_public": "low"
+      },
+      "visual_concept": "A single empty chair centered slightly off-axis in a spare, well-lit conference room, occupying the middle-ground of the frame. The chair faces a large, plain window that acts as a vanishing point, drawing the eye through the glass to a soft-focus cityscape beyond. The surrounding room is kept minimal — no clutter, no other furniture competing for attention — so the chair reads as a placeholder for leadership presence or absence. Lighting is cool natural daylight from the window, casting a gentle shadow behind the chair toward the viewer, suggesting forward momentum. The palette is muted grey and white with a single warm-toned wood note from the chair itself.",
+      "red_flags": [
+        "Content is a podcast excerpt with no detailed findings, frameworks, or data reported — the enrichment is based on a brief RSS summary only.",
+        "Not peer-reviewed; this is a practitioner/media format.",
+        "Potential promotional context: episode is a bonus tied to a paid HBR summit event; ticket sales for future events are mentioned in the excerpt.",
+        "IDEO has a commercial interest in promoting innovation consulting frameworks; no independent corroboration of claims is available from this excerpt.",
+        "AI relevance is ambient (summit theme) rather than substantive in the episode itself — pillar fit is weak."
+      ],
+      "enriched": true,
+      "enrichment_cached": false
+    },
+    {
+      "title": "Inside Bairong’s Bet on a Performance-Based AI Workforce",
+      "link": "https://hbr.org/podcast/2026/12/inside-bairongs-bet-on-a-performance-based-ai-workforce",
+      "source": "HBR Cold Call (podcast)",
+      "published_display": "Dec 08, 2026",
+      "authors": "Unknown",
+      "summary": "Felix Zhang, founder and CEO of the Beijing-based enterprise AI company Bairong, had a workforce of more than 1,200 human employees and 200,000 AI agents. These AI agents carried job titles, key performance indicators (KPIs), and reporting lines; together, they processed approximately 100 million customer interactions and facilitated up to $12 billion in transactions daily for more than 8,500 clients. Having proven the outcome pricing and business model across financial services, telecom, and insurance—and, increasingly, in international markets--Zhang faced a harder question: Which parts of Bairong’s advantage were durable as AI capability became cheaper and more widely available? Harvard Business School professor Tsedal Neeley and host Brian Kenny discussed the case, Bairong: 1,200 Human and 200,000 AI Agent Employees—Each with KPIs, and the potential in bringing to scale the use of AI agents as part of a workforce.",
+      "ai_strong": 7,
+      "ai_booster": 0,
+      "domain_matches": 3,
+      "edu_demoted": false,
+      "score": 7.58,
+      "reappear": false,
+      "enriched": false,
+      "enrichment_error": "enrichment failed after 2 attempts: Expecting property name enclosed in double quotes: line 26 column 811 (char 4100)"
+    },
+    {
+      "title": "Innovation Summit 2026: HCLTech’s C Vijayakumar on Pivoting for the AI Era",
+      "link": "https://hbr.org/podcast/2026/12/innovation-summit-2026-hcltechs-c-vijayakumar-on-pivoting-for-the-ai-era",
+      "source": "HBR IdeaCast (podcast)",
+      "published_display": "Dec 03, 2026",
+      "authors": "Unknown",
+      "summary": "In this special bonus episode, recorded live at HBR’s Innovation Summit, C Vijayakumar, CEO of HCLTech, talks with Alison Beard about how to lead with transparent communication in times of transition, the company’s ambitions plan to double their revenue with half the people, and the challenges enterprises face in scaling AI adoption.\nThe November 12 Innovation Summit brought together business leaders and leading thinkers to examine how companies can innovate at speed, rethink how their organizations work in the AI era, and translate new ideas and technologies into business results. \nOur next virtual event is the 2027 Strategy Summit, happening on February 11. You can buy tickets now at hbr.org/strategysummit.",
+      "ai_strong": 3,
+      "ai_booster": 0,
+      "domain_matches": 7,
+      "edu_demoted": false,
+      "score": 5.9,
+      "reappear": true,
+      "enriched": false,
+      "enrichment_error": "enrichment failed after 2 attempts: Unterminated string starting at: line 31 column 5 (char 4149)"
+    },
+    {
+      "title": "Parametric Humans: A Psychologically Grounded Model of Human Personalities for Large Language Models",
+      "link": "https://arxiv.org/abs/2612.19303",
+      "source": "arXiv: Computers & Society (cs.CY)",
+      "published_display": "Dec 15, 2026",
+      "authors": "Jorge E. Le\\'on, Thomas Wachter",
+      "summary": "arXiv:2612.19303v1 Announce Type: cross \nAbstract: Large language models (LLMs) are increasingly used to simulate people (as participants in social-science studies, as characters in games and training scenarios, and as agents in simulated societies). In most of this work, a person is a short description in a prompt, and whatever psychology the simulation has is left implicit in the language model. We review the literature on modeling human personalities with LLMs and find that, although personality, dark traits, cognitive ability, psychopathology, memory, drives and emotion have each been studied, no existing work integrates them into one model of a person. We then propose such a model, the \\emph{parametric human}. A persona is a vector of stable traits (the six HEXACO domains, the Dark Tetrad, general cognitive ability and disintegration, a trait of psychosis proneness), sampled from a population correlation structure, together with a state (homeostatic drives, core affect, memory and the state level of disintegration) that evolves in simulated time. A control layer updates the state with explicit equations taken from psychology and compiles it, at every step, into the conditioning of the language model through text, activation steering and decoding parameters, while a gate based on item response theory is designed to make the persona's cognitive performance follow that of a human of the same ability. We also propose a protocol to validate the realism of the resulting personas.",
+      "ai_strong": 4,
+      "ai_booster": 0,
+      "domain_matches": 2,
+      "edu_demoted": false,
+      "score": 5.89,
+      "reappear": false,
+      "claude_summary": "How should a large language model simulate a person rather than merely impersonate one? This paper argues that current LLM-based persona work leaves personality implicit, borrowing whatever psychology happens to be encoded in the model's weights. The authors propose the 'parametric human': a structured specification combining stable traits (HEXACO personality domains, Dark Tetrad, cognitive ability, psychosis-proneness), sampled from empirically derived population correlation structures, with a dynamic state layer covering drives, affect, and memory. A control layer translates this specification into the model's conditioning at each inference step. The goal is internally consistent, psychologically realistic synthetic agents usable in social-science simulations, game characters, and training scenarios. A validation protocol is also proposed, though the work is a conceptual framework rather than a large-scale empirical study.",
+      "pillar": "AI Algorithms & Data",
+      "pillar_relevance": 62,
+      "centre_angle": "This paper proposes a formal architecture for embedding structured psychological profiles into LLM-based agents, moving persona simulation from an implicit, prompt-dependent craft toward a reproducible, parameterised methodology. From CAMO's perspective on algorithmic foundations, the implication is methodological: if organisations or researchers use synthetic agents to pre-test policies, train managers, or model consumer behaviour, the fidelity of those simulations depends on whether the underlying 'person model' is psychologically coherent or an artefact of the LLM's training distribution. The parametric human framework raises the bar for what counts as a valid synthetic participant—a question that sits squarely alongside concerns about endogeneity and self-fulfilling dynamics that CAMO's work on algorithmic decision-making has already surfaced.",
+      "matched_camo": [
+        {
+          "id": "dynamic-selection-2023",
+          "title": "Dynamic Selection in Algorithmic Decision-making",
+          "url": "https://camo.hku.hk/2023-01-dynamic-selection-algorithmic/",
+          "reason": "Both papers are concerned with the validity of data or agents used in algorithmic systems—parametric humans addresses whether synthetic personas faithfully represent real population distributions, while dynamic selection addresses how endogenous data generation distorts the learning signal, raising parallel questions about what an algorithm is actually trained on or tested against."
+        }
+      ],
+      "key_takeaway": "LLM-based simulations of people are only as reliable as the psychological model underpinning the persona—and right now that model is usually absent.",
+      "audience_relevance": {
+        "managers_csuite": "low",
+        "policy_makers": "medium",
+        "general_econ_public": "low"
+      },
+      "visual_concept": "A single human silhouette rendered in clean vector style, centered and slightly below mid-frame, its interior subdivided into a small number of labelled geometric compartments—six or eight polygonal cells of different muted colours representing distinct trait dimensions. Behind the figure, a plain off-white background recedes to a single vanishing point directly at the figure's head, drawing the eye inward to the structure inside the person rather than outward to any environment. The overall palette is cool and neutral—slate blues, pale amber, soft grey—lit by a diffuse, even light with no hard shadows, reinforcing the sense of a diagram that is also a portrait. The composition should feel architectural and schematic rather than organic.",
+      "red_flags": [
+        "Preprint only (arXiv cs.CY); not peer-reviewed at time of publication.",
+        "The proposed framework is conceptual—no large-scale empirical validation of the parametric human against real human behaviour is reported in the excerpt.",
+        "Publication date listed as December 2026, which is in the future relative to most training data; verify this is not a metadata error before citing."
+      ],
+      "enriched": true,
+      "enrichment_cached": false
+    },
+    {
+      "title": "How AI Labs at Salesforce is putting AI to work across the enterprise",
+      "link": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/how-ai-labs-at-salesforce-is-putting-ai-to-work-across-the-enterprise",
+      "source": "McKinsey Insights",
+      "published_display": "Dec 11, 2026",
+      "authors": "Unknown",
+      "summary": "Kaylin Voss, chief revenue officer of Salesforce’s AI Labs, explains how the business, which operates like a venture firm inside Salesforce, uses AI to help sales teams spend more time with customers.",
+      "ai_strong": 4,
+      "ai_booster": 0,
+      "domain_matches": 3,
+      "edu_demoted": false,
+      "score": 5.89,
+      "reappear": false,
+      "claude_summary": "Salesforce's AI Labs operates as an internal venture unit tasked with deploying AI across the company's own commercial operations, not just building products for external clients. Chief Revenue Officer Kaylin Voss describes how the unit directs AI toward sales workflows, with the stated goal of reducing time spent on administrative and preparatory tasks so that sales staff can increase direct customer interaction. The article is based on an interview excerpt and is thin on quantitative evidence, but it offers a practitioner's account of how a large software firm structures an internal AI deployment function and ties that deployment explicitly to sales team productivity and revenue outcomes.",
+      "pillar": "AI Adoption",
+      "pillar_relevance": 65,
+      "centre_angle": "This interview argues that housing AI deployment inside a dedicated internal venture unit — rather than diffusing it across business lines — accelerates adoption and keeps it tied to commercial outcomes. From CAMO's perspective on AI adoption, this organizational design question is underexplored: our Deloitte-HKU AI Adoption Index finds that the dominant barriers to enterprise AI are executional and structural, not technical, suggesting that how firms organize the adoption function matters as much as the tools themselves. The Salesforce model, where a named leader owns both the AI agenda and revenue accountability, is one structural answer to the coordination failures that stall most enterprise deployments.",
+      "matched_camo": [
+        {
+          "id": "deloitte-hku-ai-adoption-index-2026",
+          "title": "Deloitte-HKU AI Adoption Index 2026: The Paradox of Promise and Performance",
+          "url": "https://camo.hku.hk/ai-adoption-survey/",
+          "reason": "Both pieces address why enterprise AI adoption falls short of expected returns and how organizational structure — not technology — is the binding constraint."
+        },
+        {
+          "id": "nanocase-decathlon-china-2026",
+          "title": "Compressing Coordination with AI at Decathlon China",
+          "url": "https://camo.hku.hk/nanocase-compressingcoordinationwithaiatdecathlonchina/",
+          "reason": "Both cases illustrate that AI's productivity gains in customer-facing or delivery workflows depend on redesigning coordination and task boundaries, not just automating individual steps."
+        }
+      ],
+      "key_takeaway": "Placing AI deployment inside a unit that also owns revenue accountability may be the organizational design that closes the gap between AI investment and measurable commercial return.",
+      "audience_relevance": {
+        "managers_csuite": "high",
+        "policy_makers": "low",
+        "general_econ_public": "medium"
+      },
+      "visual_concept": "A single glass-walled meeting room, seen from outside, centered slightly left of frame at mid-distance. Inside, one seated figure faces a large wall-mounted display showing a clean dashboard of horizontal bar charts — the focal subject is the display itself, luminous against an otherwise dim interior. A long corridor stretching behind the glass creates a vanishing point that draws the eye toward the lit screen. The surrounding office floor is intentionally sparse — empty desks, neutral concrete and steel — so nothing competes with the room. Lighting is cool-white inside the room against a warmer, dimmer ambient outside, reinforcing the idea of a focused unit operating within a larger organization.",
+      "red_flags": [
+        "Source is a McKinsey Insights interview, not independent journalism or peer-reviewed research — potential promotional framing favorable to Salesforce.",
+        "RSS excerpt is very thin; the full article may contain more evidence but could not be verified from available content.",
+        "No quantitative outcome data cited in the excerpt; claims about sales team time reallocation are unverified.",
+        "CRO of AI Labs is a named executive at Salesforce — inherent conflict of interest in self-reporting adoption success."
+      ],
+      "enriched": true,
+      "enrichment_cached": false
+    },
+    {
+      "title": "Wireless Communication Researchers in the Era of AI Agents: An Analysis of Online Survey Results",
+      "link": "https://arxiv.org/abs/2612.22136",
+      "source": "arXiv: Computers & Society (cs.CY)",
+      "published_display": "Dec 15, 2026",
+      "authors": "Boyu Ning, Anass Sedrati, Emil Bj\\\"ornson",
+      "summary": "arXiv:2612.22136v1 Announce Type: new \nAbstract: Artificial intelligence (AI) agents increasingly support scientific work, raising questions about the changing role of researchers. We investigate these questions through an anonymous online survey of 310 respondents from a communications-oriented community, most of whom work in wireless and mobile communications. The questionnaire measures the combined use of conversational assistants and agents. The analysis covers all nine items, including reported uses, perceived benefits, concerns, and researcher roles. We use aggregate response counts to establish where frequent use, learning, and concerns necessarily coexist. The findings distinguish widespread use from perceived value and show that routine assistance can coexist with reservations about reliability and independent research skills. Identifying meaningful research directions is the leading perceived researcher role. Building on these observations, we discuss challenges in verification, expertise development, scientific value, and accountability, and propose practices for addressing them. The study offers a descriptive view of a self-selected sample and motivates further evaluation of scientific quality, verification effort, and unaided competence.",
+      "ai_strong": 3,
+      "ai_booster": 0,
+      "domain_matches": 2,
+      "edu_demoted": false,
+      "score": 4.91,
+      "reappear": false,
+      "claude_summary": "A survey of 310 researchers—mostly in wireless and mobile communications—examines how AI agents and conversational assistants are reshaping scientific work. Widespread adoption coexists with meaningful reservations: users report routine productivity gains but worry about reliability, erosion of independent research skills, and accountability for AI-generated outputs. The study finds that identifying meaningful research directions remains the role researchers most associate with human judgment. It raises practical questions about verification effort, expertise development over time, and whether scientific quality can be maintained when AI handles increasing shares of analytical work. The sample is self-selected and descriptive, so findings are indicative rather than definitive.",
+      "pillar": "AI & Jobs",
+      "pillar_relevance": 72,
+      "centre_angle": "This survey documents a tension that extends well beyond communications research: routine AI assistance is adopted widely, yet practitioners simultaneously worry that it may erode the very competencies it is meant to support. From CAMO's perspective on how AI reshapes careers and accountability, the finding echoes themes in our work on the hidden social penalties of AI use—where adoption is visible but its effects on perceived and actual competence are harder to measure. The accountability gap the authors identify, particularly around verification and attribution of AI-generated outputs, is precisely the kind of organisational design problem that firms and research institutions will need to solve as agent-assisted work becomes the norm.",
+      "matched_camo": [
+        {
+          "id": "hidden-penalty-ai-work-2025",
+          "title": "Research: The Hidden Penalty of Using AI at Work",
+          "url": "https://camo.hku.hk/2025-02-research-hidden-penalty/",
+          "reason": "Both pieces examine how AI adoption affects perceptions of competence and skill, with the survey's concern about eroding independent research skills directly paralleling the competence penalty documented among engineers who use AI assistance."
+        },
+        {
+          "id": "genai-mediocrity-trap-2025",
+          "title": "Better Technology, Worse Motivation: GenAI and the Mediocrity Trap",
+          "url": "https://camo.hku.hk/2025-01-better-technology-worse/",
+          "reason": "The survey's finding that routine AI assistance coexists with concerns about sustained skill development mirrors CAMO's experimental evidence that AI can reduce the motivation required for high-effort, high-quality work."
+        }
+      ],
+      "key_takeaway": "Researchers adopt AI agents for routine tasks readily, but worry it is quietly degrading the independent judgment and verification skills that define scientific quality.",
+      "audience_relevance": {
+        "managers_csuite": "medium",
+        "policy_makers": "medium",
+        "general_econ_public": "low"
+      },
+      "visual_concept": "A single wooden desk, centered in the frame at mid-distance, holds one open notebook with a few handwritten lines visible—the focal subject. The desk sits in a spare, daylit room with clean walls that recede to a vanishing point directly behind it, drawing the eye toward the notebook. The surrounding space is intentionally sparse: no clutter, no screens visible, just the desk and its receding environment. Lighting is cool northern daylight, soft and even, casting a gentle shadow forward from the notebook toward the viewer. The palette is muted white, grey, and warm paper-tone, suggesting quiet deliberation rather than urgency.",
+      "red_flags": [
+        "Self-selected sample of 310 respondents from a single professional community (communications researchers) limits generalisability to other scientific fields or industries.",
+        "Survey is descriptive and correlational; causal claims about AI's effect on skill erosion are not empirically established.",
+        "Not yet peer-reviewed (arXiv preprint); findings should be treated as preliminary.",
+        "Published date of Dec 15, 2026 is in the future relative to current knowledge cutoff—editor should verify this date is correct before publishing."
+      ],
+      "enriched": true,
+      "enrichment_cached": false
+    },
+    {
+      "title": "AI in the Australian for-purpose sector: How to pilot safely",
+      "link": "https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely",
+      "source": "McKinsey Insights",
+      "published_display": "Dec 15, 2026",
+      "authors": "Unknown",
+      "summary": "Choose a meaningful workflow—not another AI tool—to test value, manage risk, and build confidence across your organisation.",
+      "ai_strong": 2,
+      "ai_booster": 0,
+      "domain_matches": 2,
+      "edu_demoted": false,
+      "score": 3.9,
+      "reappear": false,
+      "claude_summary": "How should non-profit and for-purpose organisations in Australia approach AI adoption without overreaching? This McKinsey piece argues that the right entry point is a meaningful workflow—one with clear value, manageable risk, and visible outcomes—rather than chasing tools for their own sake. The guidance emphasises piloting deliberately: choosing processes where failure is recoverable, success is measurable, and staff can build genuine confidence rather than compliance. The article is practitioner-oriented and light on empirical evidence, drawing instead on advisory experience. It is aimed at leaders in charities, NGOs, and social enterprises who face resource constraints and stakeholder scrutiny that make poorly scoped AI pilots especially costly.",
+      "pillar": "AI Adoption",
+      "pillar_relevance": 68,
+      "centre_angle": "This article argues that for-purpose organisations should anchor AI pilots to specific workflows rather than to tool acquisition, treating early deployments as structured tests of value and risk tolerance. From CAMO's perspective on AI adoption, the advice resonates with a broader pattern documented in our research: the dominant barriers to AI adoption are organisational and executional, not technical—siloed teams, cultural resistance, and the absence of quick wins consistently explain why pilots stall (see the Deloitte-HKU AI Adoption Index 2026). The for-purpose sector adds a layer of accountability pressure—to donors, regulators, and beneficiaries—that makes the sequencing of pilots and the design of fallback positions more consequential than in commercial settings.",
+      "matched_camo": [
+        {
+          "id": "deloitte-hku-ai-adoption-index-2026",
+          "title": "Deloitte-HKU AI Adoption Index 2026: The Paradox of Promise and Performance",
+          "url": "https://camo.hku.hk/ai-adoption-survey/",
+          "reason": "Both pieces identify organisational and cultural barriers—rather than technical ones—as the primary obstacles to realising value from AI adoption, and both counsel a deliberate, staged approach to deployment."
+        }
+      ],
+      "key_takeaway": "Before choosing an AI tool, choose the right workflow to test it on—one where the stakes are real but a misstep is recoverable.",
+      "audience_relevance": {
+        "managers_csuite": "medium",
+        "policy_makers": "medium",
+        "general_econ_public": "low"
+      },
+      "visual_concept": "A single wooden pilot's checklist clipboard, centered slightly left of frame at mid-ground scale, resting on a plain light-grey desk surface with nothing else competing for attention. A single shaft of soft natural daylight enters from the upper right, pooling directly onto the clipboard and casting a clean diagonal shadow to the lower left. The background is a blurred, neutral open-plan office interior—just enough depth to suggest an organisational setting without detail. Palette is warm white and muted sand tones, with the clipboard's timber grain providing the only texture. The mood is calm and deliberate, evoking methodical preparation rather than urgency.",
+      "red_flags": [
+        "No named authors; advisory provenance means findings reflect McKinsey practitioner opinion rather than independent empirical research.",
+        "RSS excerpt is thin—full article content unavailable for verification; summary and analysis rest on the excerpt alone.",
+        "McKinsey has a commercial interest in AI consulting engagements with the for-purpose sector, which may shape framing.",
+        "Publication date (Dec 15, 2026) is future-dated relative to current knowledge; content could not be independently verified."
+      ],
+      "enriched": true,
+      "enrichment_cached": false
+    },
+    {
+      "title": "Rethinking work for the AI era: A conversation with UKG’s Prakash Kota",
+      "link": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/rethinking-work-for-the-ai-era-a-conversation-with-ukgs-prakash-kota",
+      "source": "McKinsey Insights",
+      "published_display": "Dec 15, 2026",
+      "authors": "Unknown",
+      "summary": "UKG’s chief transformation officer explains why companies should redesign work around AI and why the people side of change matters most for progress.",
+      "ai_strong": 2,
+      "ai_booster": 0,
+      "domain_matches": 2,
+      "edu_demoted": false,
+      "score": 3.9,
+      "reappear": false,
+      "claude_summary": "UKG's chief transformation officer Prakash Kota argues that companies should not simply layer AI onto existing work structures but instead fundamentally redesign processes around AI's capabilities. The conversation emphasizes that technical deployment is the easier part of AI adoption; the harder and more consequential challenge is managing the human and organizational dimensions of change — culture, trust, and role redefinition. Kota's position is that firms treating AI as a tool rather than a structural prompt for work redesign will capture only a fraction of potential value. The excerpt is thin on empirical specifics, but the core thesis is that people-side change management is the binding constraint on AI-driven organizational progress.",
+      "pillar": "AI Adoption",
+      "pillar_relevance": 72,
+      "centre_angle": "This article argues that redesigning work around AI — rather than automating existing tasks — is the decisive challenge for firms, and that organizational and cultural resistance is the primary bottleneck. From CAMO's perspective on AI adoption, this aligns closely with what the Deloitte-HKU AI Adoption Index 2026 found empirically: among C-suite executives in mainland China and Hong Kong, the dominant barriers to AI value realization are organizational and executional — siloed departments, cultural resistance, and lack of quick wins — rather than technical deficiencies. The practical implication is that change management capability, not compute or model access, is the scarce resource firms should be investing in.",
+      "matched_camo": [
+        {
+          "id": "deloitte-hku-ai-adoption-index-2026",
+          "title": "Deloitte-HKU AI Adoption Index 2026: The Paradox of Promise and Performance",
+          "url": "https://camo.hku.hk/ai-adoption-survey/",
+          "reason": "Both the article and the survey identify organizational and cultural barriers — not technical gaps — as the primary reason AI adoption falls short of expected value, making the empirical survey a direct evidential complement to Kota's practitioner argument."
+        }
+      ],
+      "key_takeaway": "AI adoption stalls not on the technology but on whether organizations are willing to redesign work and manage the cultural change that redesign requires.",
+      "audience_relevance": {
+        "managers_csuite": "high",
+        "policy_makers": "medium",
+        "general_econ_public": "low"
+      },
+      "visual_concept": "A single office chair — modern, mid-century in form, shot from slightly below eye level and centered in the frame — sitting at the junction of two converging corridors in a spare, minimalist workspace. The corridors act as leading lines drawing the eye toward the chair as focal point. The environment is clean and uncluttered: pale concrete walls, diffuse cool-white ambient light with a single warm spotlight falling directly onto the chair from above, casting a soft elliptical shadow behind it. The surrounding space fades into soft defocus, keeping all compositional weight on that one seat — suggesting both the centrality of the human role and the open question of who, or what, occupies it next.",
+      "red_flags": [
+        "Source is a practitioner interview, not peer-reviewed research — findings are practitioner opinion rather than empirical evidence.",
+        "RSS excerpt is brief; the full article may contain more substantive claims that cannot be verified from the excerpt alone.",
+        "McKinsey Insights content may carry implicit promotional framing for consulting services related to AI transformation."
+      ],
+      "enriched": true,
+      "enrichment_cached": false
+    }
+  ]
+}
