@@ -558,13 +558,19 @@
   ],
   "https://hbr.org/podcast/2026/12/innovation-summit-2026-hcltechs-c-vijayakumar-on-pivoting-for-the-ai-era": [
     "2026-12-08",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-22"
   ],
   "https://hbr.org/podcast/2026/12/innovation-summit-2026-ideos-mike-peng-on-how-to-lead-innovation": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-22"
+  ],
+  "https://hbr.org/podcast/2026/12/innovation-summit-2026-lumen-technologies-kate-johnson-on-reinventing-infrastructure-for-the-ai-era": [
+    "2026-12-22"
   ],
   "https://hbr.org/podcast/2026/12/inside-bairongs-bet-on-a-performance-based-ai-workforce": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-22"
   ],
   "https://sloanreview.mit.edu/article/algorithms-trap-us-in-the-familiar-can-they-also-spark-breakthroughs/": [
     "2026-08-25"
@@ -693,11 +699,17 @@
     "2026-06-09",
     "2026-06-16"
   ],
+  "https://www.anthropic.com/institute/scaling-agents": [
+    "2026-12-22"
+  ],
   "https://www.anthropic.com/research/agents-judgment-calls": [
     "2026-11-03",
     "2026-11-10",
     "2026-11-17",
     "2026-11-24"
+  ],
+  "https://www.anthropic.com/research/ai-changing-ai-research": [
+    "2026-12-22"
   ],
   "https://www.anthropic.com/research/alignment-assessment-ukaisi": [
     "2026-11-17"
@@ -726,7 +738,8 @@
     "2026-12-01"
   ],
   "https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-22"
   ],
   "https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-laying-a-strong-foundation": [
     "2026-07-21",
@@ -746,10 +759,12 @@
     "2026-06-23"
   ],
   "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/how-ai-labs-at-salesforce-is-putting-ai-to-work-across-the-enterprise": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-22"
   ],
   "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/rethinking-work-for-the-ai-era-a-conversation-with-ukgs-prakash-kota": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-22"
   ],
   "https://www.mckinsey.com/capabilities/mckinsey-technology/overview/cybersecurity/the-boards-role-in-managing-emerging-ai-risks": [
     "2026-06-01",
@@ -763,6 +778,9 @@
   ],
   "https://www.mckinsey.com/capabilities/operations/our-insights/stacking-the-odds-a-blueprint-for-successfully-scaling-agentic-ai": [
     "2026-09-15"
+  ],
+  "https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value": [
+    "2026-12-22"
   ],
   "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/ai-is-changing-how-we-work-is-your-organization-ready": [
     "2026-10-06"

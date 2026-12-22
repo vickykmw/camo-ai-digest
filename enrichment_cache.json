@@ -1,73 +1,4 @@
 {
-  "https://arxiv.org/abs/2503.18238": {
-    "data": {
-      "audience_relevance": {
-        "general_econ_public": "medium",
-        "managers_csuite": "high",
-        "policy_makers": "medium"
-      },
-      "centre_angle": "This study argues that the productivity gains from AI agents are not automatic — they depend heavily on how teams are structured and how communication is managed. From CAMO's perspective on AI adoption, this reframes the managerial challenge: the question is not whether to deploy AI agents but how to redesign team workflows around AI-appropriate work processes. This connects to findings from CAMO's Decathlon China case, where AI optimized individual tasks but coordination patterns between people determined whether system-level gains materialized — the parallel here is that interpersonal communication styles appropriate for human teams actively degrade human-AI team output.",
-      "claude_summary": "A large-scale field experiment with 2,234 participants producing over 11,000 advertisements finds that human-AI teams are 50% more productive per worker and generate higher text quality, while human-human teams produce higher image quality — illustrating AI's uneven capability frontier. A live experiment on X (~5M impressions) showed both quality types translate to distinct commercial outcomes. Crucially, the study identifies two mechanisms: task-oriented communication amplifies human-AI team performance across all dimensions and prevents homogenization, while interpersonal communication — beneficial in human-human teams — undermines human-AI team output. Delegation improves text quality but drives output homogeneity. The finding that process design, not just AI access, determines performance outcomes has direct implications for how organizations structure human-AI collaboration.",
-      "key_takeaway": "Human-AI teams outperform on productivity and text quality only when communication is task-oriented — the wrong team process can negate AI's advantage entirely.",
-      "matched_camo": [
-        {
-          "id": "nanocase-decathlon-china-2026",
-          "reason": "Both the article and the Decathlon case demonstrate that AI adoption reshapes organizational bottlenecks from task execution to coordination and process design, and that gains depend on restructuring work patterns rather than simply introducing AI tools.",
-          "title": "Compressing Coordination with AI at Decathlon China",
-          "url": "https://camo.hku.hk/nanocase-compressingcoordinationwithaiatdecathlonchina/"
-        },
-        {
-          "id": "genai-mediocrity-trap-2025",
-          "reason": "Both studies identify conditions under which AI assistance produces lower-quality creative outputs — here, through diversity collapse and interpersonal communication mismatches — suggesting AI's effect on creative work quality is contingent and not uniformly positive.",
-          "title": "Better Technology, Worse Motivation: GenAI and the Mediocrity Trap",
-          "url": "https://camo.hku.hk/2025-01-better-technology-worse/"
-        }
-      ],
-      "pillar": "AI Adoption",
-      "pillar_relevance": 88,
-      "red_flags": [
-        "Preprint posted on arXiv; not yet peer-reviewed in a journal, so findings should be treated as preliminary.",
-        "Study platform (Pairit) was developed by the authors, which introduces potential experimenter-demand effects or platform design choices that could favor certain outcomes.",
-        "Ad production is a specific creative task — generalizability to other organizational contexts (e.g., knowledge work, decision-making, services) is unclear and should not be assumed."
-      ],
-      "visual_concept": "A long rectangular conference table photographed from a low angle at one end, with a single empty chair centered in the foreground as the focal subject. The table recedes sharply toward a vanishing point at the far end of the room, drawing the eye through the frame. On one side of the table, papers and notebooks are arranged in loose clusters suggesting organic human interaction; on the opposite side, identical evenly spaced single-sheet documents suggest structured, task-oriented output. The room is spare — bare walls, minimal objects — so nothing competes with the table's geometry. Lighting is cool and directional from high windows on one side, casting long soft shadows across the table surface and reinforcing the division between the two sides."
-    },
-    "enriched_at": "2026-10-20",
-    "model": "claude-sonnet-4-6",
-    "title": "Collaborating with AI Agents: Field Experiments on Teamwork, Productivity, and Performance"
-  },
-  "https://arxiv.org/abs/2604.12851": {
-    "data": {
-      "audience_relevance": {
-        "general_econ_public": "low",
-        "managers_csuite": "medium",
-        "policy_makers": "high"
-      },
-      "centre_angle": "This study shows that fine-tuning LLMs on demographic preference data produces a classic accuracy-fairness tradeoff: average performance improves, but the gap between well-represented and underrepresented subgroups widens. From CAMO's perspective on the statistical and algorithmic foundations of trustworthy AI, this is a concrete instance of a broader problem in algorithmic decision-making — optimizing a system on aggregate outcomes can systematically disadvantage minority subgroups in ways that aggregate metrics conceal. The finding is especially relevant for organizations deploying AI in culturally diverse contexts, such as customer service, HR screening, or policy consultation, where assuming a culturally neutral model introduces hidden bias that neither developers nor deployers may notice.",
-      "claude_summary": "Can AI language models reliably represent the values of specific demographic subgroups, or do they default to a dominant cultural average? Using Singapore as a case study and the World Values Survey as a benchmark, this paper finds that even top-tier models like GPT-4.1 correctly predict subgroup modal preferences only 57.4% of the time. Fine-tuning on structured preference data improves accuracy on unseen subgroups by 17.4 percentage points on average, but introduces a fairness problem: gains are uneven, with models performing substantially better for young, male, Chinese, and Christian personas. The disparity between best- and worst-served groups widens after fine-tuning, even as average accuracy rises. The study raises a fundamental question about whether culturally aligned AI can be both accurate and equitable across the populations it is meant to serve.",
-      "key_takeaway": "Fine-tuning LLMs for cultural alignment raises average accuracy but widens performance gaps between demographic subgroups, meaning organizations that rely on a single accuracy number to validate culturally adapted AI may be deploying systems that are quietly less fair than their predecessors.",
-      "matched_camo": [
-        {
-          "id": "dynamic-selection-2023",
-          "reason": "Both papers examine how the data and optimization choices embedded in an algorithm produce systematic biases — self-fulfilling bias in bandit models there, subgroup representation bias in LLM alignment here — that are invisible in aggregate performance metrics.",
-          "title": "Dynamic Selection in Algorithmic Decision-making",
-          "url": "https://camo.hku.hk/2023-01-dynamic-selection-algorithmic/"
-        }
-      ],
-      "pillar": "AI Algorithms & Data",
-      "pillar_relevance": 72,
-      "red_flags": [
-        "Preprint (arXiv), not yet peer-reviewed; findings should be treated as preliminary.",
-        "Case study is limited to Singapore using the World Values Survey, which may limit generalisability to other cultural or national contexts.",
-        "The 57.4% accuracy baseline for GPT-4.1 depends on how 'modal preference' is operationalized, which requires scrutiny of the methodology not fully visible in the abstract.",
-        "The fairness metric used (distance-aware) differs from the accuracy metric used to report gains, making direct comparison of improvement vs. disparity claims require careful reading."
-      ],
-      "visual_concept": "A large mosaic wall centered in the frame, occupying two-thirds of the image height, composed of dozens of small square tiles each filled with a distinct muted color — representing distinct demographic subgroups. Most tiles in the upper portion of the mosaic are crisp and well-defined, but toward the lower edges the tiles become blurred and desaturated, visually encoding uneven model performance across groups. A single overhead spotlight falls directly on the center of the mosaic, creating a gradient of clarity from the illuminated core outward to dim, indistinct edges. The surrounding space is a spare, minimalist gallery interior — white walls, stone floor — kept deliberately empty so the mosaic holds all the visual weight. The overall palette is cool and neutral, with the mosaic tiles providing the only color, reinforcing the idea that diversity is present but unevenly legible."
-    },
-    "enriched_at": "2026-10-20",
-    "model": "claude-sonnet-4-6",
-    "title": "Can Persona-Prompted LLMs Emulate Subgroup Values? An Empirical Analysis of Generalisability and Fairness in Cultural Alignment"
-  },
   "https://arxiv.org/abs/2607.00551": {
     "data": {
       "audience_relevance": {
@@ -136,70 +67,6 @@
     "enriched_at": "2026-12-01",
     "model": "claude-sonnet-4-6",
     "title": "The Human-AI Substitution Principle: When will you be replaced by AI in your organization?"
-  },
-  "https://arxiv.org/abs/2610.23025": {
-    "data": {
-      "audience_relevance": {
-        "general_econ_public": "low",
-        "managers_csuite": "medium",
-        "policy_makers": "low"
-      },
-      "centre_angle": "This study addresses a measurement problem that grows more consequential as generative AI commoditizes content production: how to attribute economic value to the upstream human expertise that steers AI outputs, rather than to the outputs themselves. From CAMO's perspective on algorithmic decision-making and causal inference, the methodological contribution — recovering causal effects of high-dimensional, interacting treatments from observational data under multimodal confounding — is directly relevant to any organization trying to evaluate which human skills or configurations actually drive AI-assisted performance. The endogeneity and self-fulfilling bias concerns that underpin CAMO's work on algorithmic decision-making apply here in a marketing context: without causal identification, firms risk optimizing for correlated proxies rather than the skill inputs that genuinely move outcomes.",
-      "claude_summary": "When AI generates marketing content at scale, the real competitive asset is no longer the ad itself but the expert knowledge used to specify the inputs that guide generation. This study tackles a core measurement problem: how do you isolate which labeling decisions by human experts causally improve ad performance, when outcomes depend on stochastic AI outputs, high-dimensional label combinations, and confounded data? The authors propose D-VAE, a causal inference framework combining a deconfounder with variational autoencoder architecture, and apply it to nearly 30,000 foundation-makeup ad creatives. AI-recommended label configurations lifted engagement by 32.7% and matched human expert performance in a field experiment. The broader implication is a methodology for pricing and optimizing the skill portfolios that sit upstream of AI-generated content.",
-      "key_takeaway": "As AI commoditizes content production, competitive advantage shifts to the expert labeling knowledge that steers AI generation — and causal inference methods can now quantify which specific skills are worth investing in.",
-      "matched_camo": [
-        {
-          "id": "dynamic-selection-2023",
-          "reason": "Both papers grapple with endogeneity and confounding in observational data generated by algorithmic systems, and both propose causal correction methods — instrumental variables in the CAMO paper, a deconfounder-VAE framework here — to recover unbiased estimates of treatment effects.",
-          "title": "Dynamic Selection in Algorithmic Decision-making",
-          "url": "https://camo.hku.hk/2023-01-dynamic-selection-algorithmic/"
-        }
-      ],
-      "pillar": "AI Algorithms & Data",
-      "pillar_relevance": 78,
-      "red_flags": [
-        "Preprint only — posted to arXiv, not yet peer-reviewed; findings should be treated as preliminary.",
-        "Applied to a single product category (foundation makeup) which may limit generalizability of the causal estimates.",
-        "The 32.7% engagement lift comes from a field experiment whose design details are not available in the excerpt — sample size, randomization unit, and duration cannot be assessed.",
-        "Publication date of October 2026 is in the future relative to the knowledge cutoff; provenance should be verified before citing."
-      ],
-      "visual_concept": "A single physical filing index card, positioned slightly off-center to the left at medium scale, resting on a clean pale-grey surface. The card bears a sparse handwritten taxonomy — a branching hierarchy of two or three terms — rendered in dark ink. A shaft of soft directional daylight enters from the upper right, pooling onto the card and casting a clean shadow that falls to the lower left, drawing the eye to the card's surface. The surrounding environment is minimal: the remainder of the frame shows only the same neutral grey surface with no competing objects. Palette is cool-white with warm amber where the light touches the card, conveying precision and deliberate classification rather than automation."
-    },
-    "enriched_at": "2026-10-20",
-    "model": "claude-sonnet-4-6",
-    "title": "Causal Value Attribution of Marketing Labels in LLM-Generated Ads: A Deconfounder Approach"
-  },
-  "https://arxiv.org/abs/2610.23212": {
-    "data": {
-      "audience_relevance": {
-        "general_econ_public": "medium",
-        "managers_csuite": "low",
-        "policy_makers": "high"
-      },
-      "centre_angle": "This whitepaper argues that the conditions enabling broad, equitable AI adoption are as much a regulatory and institutional design problem as a technical one—and that without active policy intervention, open and cooperative alternatives will continue to be enclosed by dominant platforms. From CAMO's perspective on AI adoption, the organizational-level barriers documented in the Deloitte-HKU AI Adoption Index 2026—siloed structures, weak data governance, cultural resistance—are compounded at the societal level when the infrastructure layer itself is controlled by a handful of actors. The paper's concern with who captures value from AI, and how adoption trajectories get locked in, is a structural counterpart to the firm-level dynamics CAMO tracks.",
-      "claude_summary": "How should regulation protect public and cooperative AI alternatives from being absorbed or displaced by dominant technology platforms? This whitepaper argues that Big Tech's control over chips, cloud infrastructure, data, and talent actively suppresses viable alternatives—particularly in the Global South—and that ethical micro-tools embedded in workflows alone cannot resist these structural pressures. The authors propose a three-part policy framework: actively promoting cooperative technologies, building collective institutional structures to sustain them, and introducing regulations that constrain private enclosure of publicly funded resources. Drawing on desk research and case studies, the paper contends that without deliberate policy intervention, even well-intentioned open alternatives tend to be appropriated by the same concentrated actors they were meant to displace.",
-      "key_takeaway": "Embedding open AI tools in workflows achieves little without parallel regulatory action to prevent dominant platforms from enclosing the infrastructure those tools depend on.",
-      "matched_camo": [
-        {
-          "id": "deloitte-hku-ai-adoption-index-2026",
-          "reason": "Both examine how structural barriers—rather than purely technical ones—determine whether AI adoption translates into broadly distributed value, though the Deloitte-HKU report focuses at the firm level while this paper addresses the infrastructure and regulatory layer.",
-          "title": "Deloitte-HKU AI Adoption Index 2026: The Paradox of Promise and Performance",
-          "url": "https://camo.hku.hk/ai-adoption-survey/"
-        }
-      ],
-      "pillar": "AI Adoption",
-      "pillar_relevance": 52,
-      "red_flags": [
-        "This is a whitepaper, not a peer-reviewed empirical study; findings rest on desk research and selected case studies rather than systematic evidence.",
-        "Advocacy framing is explicit—the paper is directed at 'campaigners, policy advocates, and grassroots organizers,' which introduces normative commitments that go beyond neutral analysis.",
-        "The arXiv preprint has not undergone peer review; empirical claims should be treated as preliminary.",
-        "Global South focus and policy specificity may limit direct relevance to CAMO's primary audience of business managers and C-suite executives in mainland China and Hong Kong."
-      ],
-      "visual_concept": "A single small cooperative building—a modest civic hall or community center—positioned slightly off-center in the left foreground, rendered in warm terracotta tones against a muted dusk sky. Behind it, a row of monolithic glass towers recedes toward a vanishing point on the right horizon, their cool blue-grey reflective surfaces drawing the eye back toward the smaller structure in the foreground through converging perspective lines. The lighting pools softly onto the civic building's facade, making it the luminous anchor of the composition while the towers remain in partial shadow. The surrounding ground is spare—a quiet plaza with minimal detail—so the contrast between the cooperative structure and the encircling scale of the towers reads immediately. Palette: warm amber and ochre for the foreground subject, cool slate and pewter for the background towers, soft overcast light overall."
-    },
-    "enriched_at": "2026-10-20",
-    "model": "claude-sonnet-4-6",
-    "title": "Regulating for an AI Commons: Adopting, sustaining, and defending people-first innovation trajectories"
   },
   "https://arxiv.org/abs/2610.31693": {
     "data": {
@@ -947,6 +814,39 @@
     "model": "claude-sonnet-4-6",
     "title": "Innovation Summit 2026: IDEO’s Mike Peng on How to Lead Innovation"
   },
+  "https://hbr.org/podcast/2026/12/innovation-summit-2026-lumen-technologies-kate-johnson-on-reinventing-infrastructure-for-the-ai-era": {
+    "data": {
+      "audience_relevance": {
+        "general_econ_public": "low",
+        "managers_csuite": "medium",
+        "policy_makers": "low"
+      },
+      "centre_angle": "This podcast episode raises the question of how incumbent infrastructure firms restructure themselves to remain relevant as AI reshapes enterprise technology demands. From CAMO's perspective on AI adoption, the more consequential and underexplored question is not whether firms update their networks, but how the organizational changes required—new partnership models, redefined internal hierarchies, and shifted job boundaries—actually get executed within large legacy organizations. The gap between strategic intent and operational reality is precisely what CAMO's Deloitte-HKU AI Adoption Index 2026 documents: adoption is widespread in name, but measurable impact remains shallow because the barriers are organizational and executional, not technical.",
+      "claude_summary": "This HBR IdeaCast episode, recorded live at HBR's Innovation Summit 2026, features Lumen Technologies CEO Kate Johnson in conversation with Adi Ignatius. The discussion centers on driving enterprise-scale change, building strategic partnerships, and sustaining competitive advantage as AI reshapes infrastructure demands. The excerpt is thin on specifics: no concrete findings, data, or policy positions are disclosed. The core premise appears to be that legacy telecommunications and networking infrastructure must be fundamentally rethought to serve AI-era enterprise needs. As a live summit recording, the content is likely practitioner-driven and anecdotal rather than evidence-based, which limits its analytical depth for a research-oriented audience.",
+      "key_takeaway": "Reinventing infrastructure for the AI era is as much an organizational challenge as a technical one, and CEO narratives from the summit stage rarely surface the executional friction that determines whether change actually lands.",
+      "matched_camo": [
+        {
+          "id": "deloitte-hku-ai-adoption-index-2026",
+          "reason": "Both the podcast and the survey grapple with the gap between executive-level AI ambition and the organizational friction that prevents it from translating into measurable results.",
+          "title": "Deloitte-HKU AI Adoption Index 2026: The Paradox of Promise and Performance",
+          "url": "https://camo.hku.hk/ai-adoption-survey/"
+        }
+      ],
+      "pillar": "AI Adoption",
+      "pillar_relevance": 42,
+      "red_flags": [
+        "Content is a live summit podcast recording, not a research paper or reported article — findings and claims cannot be verified against a written source.",
+        "The RSS excerpt is too thin to establish what, if any, concrete arguments or evidence are presented; enrichment is based almost entirely on context and framing.",
+        "Likely paywalled or registration-gated via HBR.",
+        "Speaker is a sitting CEO with an inherent interest in presenting her company's strategic positioning favorably — no independent corroboration evident.",
+        "No authors, researchers, or methodology cited; purely practitioner opinion format."
+      ],
+      "visual_concept": "A single large steel communications tower photographed from directly below, centered in the frame and filling roughly two-thirds of the vertical composition, so the eye lands immediately on the structure's latticed spine. A vanishing point above the tower's peak draws the gaze upward into a pale, overcast sky that gradually lightens from steel-blue at the horizon to near-white at the top. The surrounding environment is minimal—a flat, empty rooftop or industrial plateau at the base of the tower, with no competing visual elements. Lighting is soft and diffuse, the kind of flat northern daylight that strips away warmth and emphasizes the tower's geometric precision. The overall palette is cool and muted: grey metal, pale sky, with no artificial color accents."
+    },
+    "enriched_at": "2026-12-22",
+    "model": "claude-sonnet-4-6",
+    "title": "Innovation Summit 2026: Lumen Technologies’ Kate Johnson on Reinventing Infrastructure for the AI Era"
+  },
   "https://sloanreview.mit.edu/article/is-hr-tech-undermining-your-strategy/": {
     "data": {
       "audience_relevance": {
@@ -984,76 +884,6 @@
     "model": "claude-sonnet-4-6",
     "title": "Is HR Tech Undermining Your Strategy?"
   },
-  "https://sloanreview.mit.edu/article/the-defining-challenge-of-responsible-ai-is-designing-systems-that-preserve-human-judgment-when-and-where-it-counts/": {
-    "data": {
-      "audience_relevance": {
-        "general_econ_public": "medium",
-        "managers_csuite": "high",
-        "policy_makers": "high"
-      },
-      "centre_angle": "This article argues that responsible AI design must actively engineer the conditions for meaningful human oversight, not merely append a human in the loop as procedural cover. From CAMO's perspective on AI adoption inside organizations, this tension is structural: as our work on mandatory AI adoption at a leading MedTech firm illustrates, when organizations focus on utilization metrics rather than genuine integration, employees comply formally while judgment atrophies in practice. The implication for managers is that preserving human judgment is an incentive and job-design problem as much as a technical one—organizations need to be explicit about which decisions AI informs versus which it makes, and build accountability structures accordingly.",
-      "claude_summary": "Now in its fifth year, the MIT SMR/BCG responsible AI survey surfaces a finding that cuts across all sectors: the central design challenge for responsible AI is not capability, but preserving meaningful human judgment at the moments that matter. The article draws on an international panel of academics and practitioners to assess how organizations are implementing responsible AI in practice. The core argument is that well-intentioned AI deployments routinely erode the conditions under which human oversight remains genuine rather than nominal. The excerpt is brief and the full findings are behind a paywall, so specific metrics and sector breakdowns cannot be confirmed, but the framing is consistent with five years of BCG/MIT SMR tracking data on responsible AI implementation.",
-      "key_takeaway": "Responsible AI is less a technical compliance exercise than an organizational design challenge: firms must deliberately architect which decisions remain human, and under what conditions, rather than treating human oversight as a default that survives deployment on its own.",
-      "matched_camo": [
-        {
-          "id": "nanocase-medtech-2026",
-          "reason": "The MedTech case directly illustrates how mandated AI use can produce formal compliance without genuine engagement, which is precisely the failure mode the article warns against when human judgment is nominally preserved but practically hollowed out.",
-          "title": "The Double-Edged Sword of Mandatory AI Adoption at a Leading Medical Device Firm",
-          "url": "https://camo.hku.hk/nanocase-medtech/"
-        },
-        {
-          "id": "nanocase-dingdong-2026",
-          "reason": "Dingdong's experience shows that AI-driven attribution can make accountability explicit while simultaneously displacing the managerial judgment needed to handle ambiguous edge cases—directly relevant to the article's concern about where human oversight must be preserved.",
-          "title": "Performance Evaluation and Employee Incentives in the AI Era: Dingdong's Transformation of VOC Assessment",
-          "url": "https://camo.hku.hk/nanocase-dingdong/"
-        }
-      ],
-      "pillar": "AI Adoption",
-      "pillar_relevance": 72,
-      "red_flags": [
-        "Article is likely paywalled at MIT Sloan Management Review; full findings not verifiable from excerpt alone.",
-        "RSS excerpt is thin—specific data, metrics, and sector breakdowns cannot be confirmed without access to the full piece.",
-        "BCG is a co-publisher with commercial interests in responsible AI consulting; findings may reflect practitioner optimism or frame issues in ways that favor consulting interventions.",
-        "Annual survey format means findings may be incremental rather than novel relative to prior four editions—editors should check whether the headline claim advances meaningfully on previous years."
-      ],
-      "visual_concept": "A single empty mid-century boardroom chair, centered slightly left of frame on the golden ratio, photographed from a low angle so it reads as monumental against a plain, receding conference table that forms a strong vanishing-point perspective line pulling the eye toward the chair. The surrounding room is deliberately spare—no clutter, no other furniture visible, just the long table surface and neutral walls. Light falls in a single cool shaft from an unseen overhead source, pooling onto the seat of the chair and casting a clean shadow behind it. The overall palette is muted grey-blue with warm amber only on the upholstered seat, suggesting both institutional authority and the question of whether that seat—human judgment—remains occupied."
-    },
-    "enriched_at": "2026-10-20",
-    "model": "claude-sonnet-4-6",
-    "title": "The Defining Challenge of Responsible AI Is Designing Systems That Preserve Human Judgment When and Where It Counts"
-  },
-  "https://sloanreview.mit.edu/article/the-new-rules-of-brand-visibility-in-ai-search/": {
-    "data": {
-      "audience_relevance": {
-        "general_econ_public": "medium",
-        "managers_csuite": "high",
-        "policy_makers": "low"
-      },
-      "centre_angle": "This article surfaces a familiar adoption pattern: organizations deploy or respond to a new AI capability—here, AI-mediated search—while their internal measurement systems and organizational routines remain calibrated to the prior technology. From CAMO's perspective on AI adoption, the more consequential finding is not the technical shift in how AI surfaces brands but the organizational inertia that prevents firms from even detecting whether their visibility is rising or falling. This echoes a broader theme in CAMO's work: the barriers to meaningful AI adoption are predominantly organizational and executional, not technical—a finding the Deloitte-HKU AI Adoption Index 2026 documents across C-suite executives in mainland China and Hong Kong.",
-      "claude_summary": "As AI-mediated search reshapes how consumers discover brands, organizations are struggling to adapt. Interviews with 15 senior marketing and digital leaders across financial services, retail, software, media, higher education, and professional services reveal three recurring problems: significant blind spots in how firms measure AI visibility, organizational inertia that slows adaptation of SEO practices, and a lack of strategic frameworks suited to AI-driven discovery. Traditional search engine optimization logic does not transfer cleanly to generative AI interfaces, yet most organizations have not updated their measurement systems or internal workflows to reflect this shift. The article is practitioner-facing and draws on qualitative interviews rather than a controlled study.",
-      "key_takeaway": "Firms that fail to update their visibility metrics and internal workflows for AI-mediated search risk being structurally invisible to a growing share of their audience, not because the technology excludes them but because their organizations are not set up to detect or respond to the shift.",
-      "matched_camo": [
-        {
-          "id": "deloitte-hku-ai-adoption-index-2026",
-          "reason": "Both pieces identify organizational inertia, siloed departments, and measurement gaps—rather than technical capability—as the primary barriers to effective AI adoption.",
-          "title": "Deloitte-HKU AI Adoption Index 2026: The Paradox of Promise and Performance",
-          "url": "https://camo.hku.hk/ai-adoption-survey/"
-        }
-      ],
-      "pillar": "AI Adoption",
-      "pillar_relevance": 62,
-      "red_flags": [
-        "Based on 15 qualitative interviews only — no quantitative validation or control conditions; findings are directional and practitioner-reported rather than causal.",
-        "Likely paywalled behind MIT Sloan Management Review subscription.",
-        "No peer-review status indicated; practitioner-facing outlet rather than academic journal.",
-        "RSS excerpt is thin — specific findings and methodology details are not fully visible, limiting confidence in summary accuracy."
-      ],
-      "visual_concept": "A single large vintage compass, centered and close in the frame, sitting on a plain pale-grey surface with nothing else competing for attention. The compass needle points confidently in one direction, but a faint etched grid beneath it—rendered in a slightly different scale and orientation—represents the old coordinate system that no longer aligns with the needle's reading. Soft, diffused overhead daylight falls directly onto the compass face, creating a gentle pool of illumination that fades to cool shadow at the frame edges. The surrounding surface is kept deliberately empty to emphasize the isolation of the instrument and the quiet tension between a tool and an environment that has quietly shifted around it. Palette is muted: aged brass tones on the compass against a cool, neutral ground."
-    },
-    "enriched_at": "2026-10-20",
-    "model": "claude-sonnet-4-6",
-    "title": "The New Rules of Brand Visibility in AI Search"
-  },
   "https://sloanreview.mit.edu/article/why-data-modeling-is-not-enough/": {
     "data": {
       "audience_relevance": {
@@ -1089,6 +919,43 @@
     "enriched_at": "2026-11-03",
     "model": "claude-sonnet-4-6",
     "title": "Why Data Modeling Is Not Enough"
+  },
+  "https://www.anthropic.com/institute/scaling-agents": {
+    "data": {
+      "audience_relevance": {
+        "general_econ_public": "medium",
+        "managers_csuite": "high",
+        "policy_makers": "medium"
+      },
+      "centre_angle": "This research note from Anthropic documents a structural threshold most firms are only beginning to contemplate: an organization where agents outnumber human workers and conduct substantive R&D work in coordinated teams. From CAMO's perspective on AI adoption, the managerial question is not merely whether agents can substitute for employees on discrete tasks, but how organizational structures, coordination norms, and accountability frameworks must change when the majority of 'workers' are non-human. CAMO's nano-cases at Decathlon China and KFC China illustrate that AI optimizes tasks rather than systems—Anthropic's own experience suggests the next frontier is redesigning the system itself when agents become the majority actor.",
+      "claude_summary": "Anthropic reports that AI agents now outnumber human employees at the company and are taking on longer, more open-ended tasks within larger teams. The research tests whether scaling agent teams accelerates results in AI R&D and science—asking how much sooner larger agent teams reach outcomes compared to smaller ones. The excerpt is thin on methodological detail, but the central claim is empirical: agent-to-human ratios have inverted, and the firm is studying the productivity implications of that inversion at scale. This positions Anthropic less as a software company and more as an early-stage laboratory for understanding how organizations composed predominantly of AI agents actually function.",
+      "key_takeaway": "When agents outnumber employees, the organization itself becomes the experiment—and the design of agent teams, not individual agent capability, determines how much faster results arrive.",
+      "matched_camo": [
+        {
+          "id": "nanocase-decathlon-china-2026",
+          "reason": "Both cases confront the same bottleneck: AI improves individual task execution, but the binding constraint shifts to coordination across agents or teams—precisely what Anthropic is testing by scaling agent team size.",
+          "title": "Compressing Coordination with AI at Decathlon China",
+          "url": "https://camo.hku.hk/nanocase-compressingcoordinationwithaiatdecathlonchina/"
+        },
+        {
+          "id": "nanocase-kfc-china-2026",
+          "reason": "KFC China's MEGA+ program tests how AI expands the effective span of control for human managers; Anthropic's experiment inverts this by asking whether larger agent teams can substitute for human team scaling altogether.",
+          "title": "Scaling Managers with AI at KFC China",
+          "url": "https://camo.hku.hk/nanocase-kfcchina/"
+        }
+      ],
+      "pillar": "AI Adoption",
+      "pillar_relevance": 72,
+      "red_flags": [
+        "Excerpt is very thin—no methodology, sample size, effect sizes, or peer-review status disclosed; claims should be treated as preliminary internal findings from a commercially interested party.",
+        "Anthropic has a direct commercial interest in demonstrating agent productivity, which introduces potential conflict of interest in interpreting and reporting results.",
+        "Published on Anthropic's own institute page, not in an independent venue; no indication of external replication or review."
+      ],
+      "visual_concept": "A sparse, top-down architectural floor plan rendered in cool blue-grey ink on white, showing a single large open workspace. The focal subject, positioned at the golden-ratio point left of center and occupying roughly one-fifth of the frame, is one clearly delineated human desk with a small warm amber lamp casting a soft pool of light onto it. Radiating outward from that desk in an orderly grid are many identical, unlit workstations—visually identical to the human one but without the lamp—implying scale and repetition without anthropomorphizing the agents. Thin perspective lines on the floor converge toward the illuminated desk as a vanishing-point device, keeping the eye anchored there. The surrounding environment is minimal: no walls, no clutter, just the grid of stations fading slightly toward the frame edges. Overall palette is cool and institutional with the single warm accent at the focal desk, suggesting both order and an emerging asymmetry in how work is distributed."
+    },
+    "enriched_at": "2026-12-22",
+    "model": "claude-sonnet-4-6",
+    "title": "Evidence from scaling agents at Anthropic"
   },
   "https://www.anthropic.com/research/agents-judgment-calls": {
     "data": {
@@ -1127,6 +994,43 @@
     "enriched_at": "2026-11-03",
     "model": "claude-sonnet-4-6",
     "title": "How AI agents shape experts’ judgment calls"
+  },
+  "https://www.anthropic.com/research/ai-changing-ai-research": {
+    "data": {
+      "audience_relevance": {
+        "general_econ_public": "medium",
+        "managers_csuite": "high",
+        "policy_makers": "medium"
+      },
+      "centre_angle": "This report from Anthropic documents a live reorganization of research work: humans are becoming supervisors of AI agents rather than individual contributors, yet full automation remains out of reach in every domain. From CAMO's perspective on AI adoption, this mirrors the pattern identified in our nano-cases — at KFC China and CIMC, AI shifted human roles toward oversight and exception-handling rather than eliminating them. The Anthropic data adds weight to the view that the dominant near-term organizational question is not whether AI replaces workers, but how management layers and accountability structures must be redesigned when AI agents become the primary producers of work.",
+      "claude_summary": "Anthropic has released internal data on how AI research work is evolving within its own organization. The headline finding is that humans are increasingly functioning as managers of AI agents rather than direct producers of research outputs. Despite the depth of AI integration, no area of Anthropic's research is fully automated — human judgment remains in the loop across all domains. The data captures a real-time transition in the structure of knowledge work at one of the world's leading AI labs, offering a rare inside view of how AI reshapes the roles of researchers when the technology is applied to its own development. The excerpt is brief; fuller findings require reading the original report.",
+      "key_takeaway": "Even at the frontier of AI development, humans are not being replaced but repositioned as managers of AI agents — with no domain yet running without human oversight.",
+      "matched_camo": [
+        {
+          "id": "nanocase-kfc-china-2026",
+          "reason": "Both cases show AI shifting human roles from direct task execution toward managerial oversight — KFC store managers moved from data-heavy operations to supervisory judgment, paralleling Anthropic researchers moving from producing outputs to managing AI agents.",
+          "title": "Scaling Managers with AI at KFC China",
+          "url": "https://camo.hku.hk/nanocase-kfcchina/"
+        },
+        {
+          "id": "nanocase-cimc-2026",
+          "reason": "CIMC's case similarly illustrates expert humans transitioning into oversight roles as AI agents absorb complex interpretation tasks, with human accountability retained at the margins — consistent with Anthropic's finding that no domain is fully automated.",
+          "title": "Scaling Expert Knowledge with AI at CIMC",
+          "url": "https://camo.hku.hk/nanocase-scalingexpertknowledgewithaiatcimc/"
+        }
+      ],
+      "pillar": "AI Adoption",
+      "pillar_relevance": 82,
+      "red_flags": [
+        "Source is Anthropic's own research blog — findings describe Anthropic's internal practices, creating a potential conflict of interest; results may not generalize beyond a frontier AI lab context.",
+        "RSS excerpt is very thin; core data, methodology, and definitions (e.g. what counts as 'managed by AI') are not visible without reading the full report.",
+        "Not peer-reviewed; this is a self-reported, self-published internal study."
+      ],
+      "visual_concept": "A single figure — rendered as a simplified silhouette in a mid-distance, centered slightly left of frame — stands at an elevated position overlooking a grid of smaller, uniformly lit workstations arranged in orderly rows below. The figure is the clear focal subject; the workstations recede toward a vanishing point behind and below them, drawing the eye upward to the human presence. The environment is a spare, architectural interior: clean concrete or pale stone, no decorative clutter. Lighting is cool and directional — a shaft of soft daylight falling onto the standing figure from above-right, leaving the rows of stations in a quieter, blue-tinted ambient light. The palette is restrained: off-white, slate grey, and muted blue, with the figure's warm tone the only point of contrast."
+    },
+    "enriched_at": "2026-12-22",
+    "model": "claude-sonnet-4-6",
+    "title": "How AI is changing AI research"
   },
   "https://www.anthropic.com/research/alignment-assessment-ukaisi": {
     "data": {
@@ -1431,6 +1335,44 @@
     "model": "claude-sonnet-4-6",
     "title": "Agentic AI in strategic sourcing: Hype or hero?"
   },
+  "https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value": {
+    "data": {
+      "audience_relevance": {
+        "general_econ_public": "low",
+        "managers_csuite": "high",
+        "policy_makers": "medium"
+      },
+      "centre_angle": "This McKinsey survey argues that value from AI in customer care accrues disproportionately to firms that move from task-level automation to system-level workflow redesign — compressing coordination and decision cycles rather than substituting individual workers. From CAMO's perspective on AI adoption, this mirrors a pattern documented in our Decathlon China nano-case: AI optimizes tasks, but the real gains come from redesigning the coordination between tasks. The survey's 'frontrunner' framing also raises a question CAMO finds important — whether organizational and incentive structures, not just technology access, explain the performance gap.",
+      "claude_summary": "McKinsey's sixth annual State of Customer Care survey finds that a subset of 'frontrunner' companies are pulling ahead of peers by converting AI — particularly agentic AI — into measurable economic gains, new operating models, and improved customer outcomes. The survey, drawing on global responses, identifies a widening performance gap between organizations that have moved beyond pilot deployments and those still experimenting. Leading firms are integrating AI agents into end-to-end service workflows rather than using AI for isolated task automation. The article is based on a proprietary McKinsey survey with limited methodological detail available in the excerpt, so specific statistics and causal claims should be treated as directional rather than definitive.",
+      "key_takeaway": "The gap between AI leaders and laggards in customer care is widening, and the differentiator is system-level workflow redesign, not access to AI tools.",
+      "matched_camo": [
+        {
+          "id": "nanocase-decathlon-china-2026",
+          "reason": "Both the survey and the Decathlon case identify coordination compression — not task-level automation — as the mechanism through which AI delivers disproportionate operational gains.",
+          "title": "Compressing Coordination with AI at Decathlon China",
+          "url": "https://camo.hku.hk/nanocase-compressingcoordinationwithaiatdecathlonchina/"
+        },
+        {
+          "id": "nanocase-csmart-yum-china-2026",
+          "reason": "Yum China's C-Smart deployment illustrates the agentic customer-care operating model the McKinsey survey identifies as the frontier, including headcount decoupling and scalable service capacity.",
+          "title": "The C-Smart Agent: A New Service Model at Yum China",
+          "url": "https://camo.hku.hk/nanocase-thecsmartagent/"
+        }
+      ],
+      "pillar": "AI Adoption",
+      "pillar_relevance": 78,
+      "red_flags": [
+        "Based on a proprietary McKinsey survey; methodology, sample size, and sampling frame are not disclosed in the excerpt — directional findings only.",
+        "McKinsey has a commercial interest in AI consulting services, which is a potential conflict of interest in reporting on AI adoption ROI.",
+        "Published as a thought-leadership report, not peer-reviewed research.",
+        "Article may be partially or fully gated on the McKinsey website for non-registered users."
+      ],
+      "visual_concept": "A single customer service floor seen from a slight elevated angle, nearly empty of people but architecturally orderly — rows of clean workstations receding toward a vanishing point at the center of the frame. One human figure sits in the foreground, left of center, at a lit screen, small relative to the space around them. The vanishing point behind the figure draws the eye through the depth of the room, underscoring scale without crowding. Lighting is cool and even, with a warm pool falling specifically on the single occupied station, suggesting human judgment persisting inside a largely automated environment. The palette is muted blue-grey throughout the space with the warm accent at the focal station."
+    },
+    "enriched_at": "2026-12-22",
+    "model": "claude-sonnet-4-6",
+    "title": "State of Customer Care 2027: Leaders pull ahead in race to agentic value"
+  },
   "https://www.mckinsey.com/capabilities/quantumblack/our-insights/reinventing-business-planning-with-agentic-ai": {
     "data": {
       "audience_relevance": {
@@ -1461,43 +1403,6 @@
     "enriched_at": "2026-11-17",
     "model": "claude-sonnet-4-6",
     "title": "Reinventing business planning with agentic AI"
-  },
-  "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-ai-value-curve-the-economics-of-applying-ai-to-existing-work": {
-    "data": {
-      "audience_relevance": {
-        "general_econ_public": "low",
-        "managers_csuite": "high",
-        "policy_makers": "medium"
-      },
-      "centre_angle": "This McKinsey piece argues that the predominant failure mode in enterprise AI is measuring adoption rather than economic value generated. From CAMO's perspective on AI adoption, this diagnosis aligns closely with findings in the Deloitte-HKU AI Adoption Index 2026, which found that nearly half of C-suite executives reported AI initiatives fell short of expected ROI — with the dominant barriers being organizational and executional rather than technical. The value curve framing is useful precisely because it pushes firms toward the task-level cost-displacement analysis that CAMO's research suggests is missing from most adoption conversations.",
-      "claude_summary": "Many organizations treat AI adoption as an end in itself, measuring deployment rates rather than economic outcomes. McKinsey's AI value curve framework reframes the question: where does AI's automation potential generate the most cost-effective returns when applied to existing work? The piece argues that firms should map tasks along a value curve that accounts for both automation feasibility and cost displacement, moving attention from 'are we using AI?' to 'where does AI actually pay?' The excerpt is thin on empirical detail, but the core argument is that misaligned measurement — tracking adoption rather than value — is the primary reason AI investments underdeliver. The framework appears aimed at helping executives prioritize AI deployment across existing workflows rather than chasing breadth of coverage.",
-      "key_takeaway": "Firms that measure AI adoption rather than cost-effective value creation are optimizing for the wrong variable and will continue to underdeliver on AI's economic potential.",
-      "matched_camo": [
-        {
-          "id": "deloitte-hku-ai-adoption-index-2026",
-          "reason": "Both pieces identify the gap between AI adoption breadth and measurable economic returns as the central challenge facing organizations today.",
-          "title": "Deloitte-HKU AI Adoption Index 2026: The Paradox of Promise and Performance",
-          "url": "https://camo.hku.hk/ai-adoption-survey/"
-        },
-        {
-          "id": "bad-job-economy-2026",
-          "reason": "The value curve's focus on cost displacement by task maps directly onto CAMO's analysis of how AI differentially reduces the cost of satisfactory versus high-effort performance, reshaping which jobs firms choose to retain.",
-          "title": "Toward a Bad Job Economy: AI Adoption, Agency Costs, and Job Design",
-          "url": "https://camo.hku.hk/toward-a-bad-job-economy-ai-adoption-agency-costs-and-job-design/"
-        }
-      ],
-      "pillar": "AI Adoption",
-      "pillar_relevance": 78,
-      "red_flags": [
-        "Source is a McKinsey consulting publication, not peer-reviewed research; findings may reflect consulting framing rather than independent empirical evidence.",
-        "RSS excerpt is very thin — the summary above is partly inferential; the full article may contain richer data or significantly different claims.",
-        "Potential conflict of interest: McKinsey has a commercial interest in advising firms on AI deployment strategy."
-      ],
-      "visual_concept": "A single large graph axis — rendered as a clean, physical architectural element like a polished metal rail or a ruled stone ledge — runs diagonally from the lower-left foreground to the upper-right background, occupying the center of a spare, cool-lit interior space. Resting on this axis at the midpoint is one distinct marker object: a small, solid geometric block (a cube or cylinder) catching a focused beam of warm amber light from above, while the rest of the composition recedes into cool blue-grey shadow. The surrounding space is minimal — a bare floor, neutral walls — so nothing competes with the block and its illuminated position on the curve. The palette contrasts warm gold at the focal point against a cool, desaturated background, suggesting the idea of identifying precisely where value concentrates along a range of possibilities. No figures, no screens, no robotic elements."
-    },
-    "enriched_at": "2026-10-20",
-    "model": "claude-sonnet-4-6",
-    "title": "The AI value curve: The economics of applying AI to existing work"
   },
   "https://www.mckinsey.com/capabilities/risk-and-resilience/our-insights/the-ai-enabled-risk-function-of-the-future": {
     "data": {
